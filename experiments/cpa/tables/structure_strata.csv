@@ -1,0 +1,57 @@
+run,stratum,tables,gold,micro_f1,tp,fp,fn
+p1_main,D0@shared | subjects = 1 subject,185,389,0.6637,1126,322,819
+p1_main,D0@shared | subjects = 2+ subjects,65,202,0.5437,491,305,519
+p1_main,D0@shared | violation = no violation,249,588,0.6239,1617,626,1323
+p1_main,D0@shared | violation = violation,1,3,0.0,0,1,15
+p1_main,D0@shared | width = width 6-9,94,268,0.5688,647,288,693
+p1_main,D0@shared | width = width <= 5,142,297,0.6671,900,313,585
+p1_main,D0@shared | width = width >= 10,14,26,0.6198,70,26,60
+p1_main,D1@shared | subjects = 1 subject,185,389,0.678,1118,235,827
+p1_main,D1@shared | subjects = 2+ subjects,65,202,0.5734,478,179,532
+p1_main,D1@shared | violation = no violation,249,588,0.6449,1596,413,1344
+p1_main,D1@shared | violation = violation,1,3,0.0,0,1,15
+p1_main,D1@shared | width = width 6-9,94,268,0.6044,642,142,698
+p1_main,D1@shared | width = width <= 5,142,297,0.674,885,256,600
+p1_main,D1@shared | width = width >= 10,14,26,0.6419,69,16,61
+p1_main,D2@shared | subjects = 1 subject,185,389,0.678,1116,231,829
+p1_main,D2@shared | subjects = 2+ subjects,65,202,0.5839,478,149,532
+p1_main,D2@shared | violation = no violation,249,588,0.6489,1594,379,1346
+p1_main,D2@shared | violation = violation,1,3,0.0,0,1,15
+p1_main,D2@shared | width = width 6-9,94,268,0.6067,642,134,698
+p1_main,D2@shared | width = width <= 5,142,297,0.6797,883,230,602
+p1_main,D2@shared | width = width >= 10,14,26,0.6419,69,16,61
+p1_main,D2@own | subjects = 1 subject,185,389,0.6784,1156,307,789
+p1_main,D2@own | subjects = 2+ subjects,65,202,0.5988,512,188,498
+p1_main,D2@own | violation = no violation,249,588,0.6542,1668,491,1272
+p1_main,D2@own | violation = violation,1,3,0.0,0,4,15
+p1_main,D2@own | width = width 6-9,94,268,0.6186,684,187,656
+p1_main,D2@own | width = width <= 5,142,297,0.6794,910,284,575
+p1_main,D2@own | width = width >= 10,14,26,0.6499,74,24,56
+gold_main,D0@shared | subjects = 1 subject,185,389,0.7006,1212,303,733
+gold_main,D0@shared | subjects = 2+ subjects,65,202,0.5835,540,301,470
+gold_main,D0@shared | violation = no violation,249,588,0.6622,1752,600,1188
+gold_main,D0@shared | violation = violation,1,3,0.0,0,4,15
+gold_main,D0@shared | width = width 6-9,94,268,0.6495,764,248,576
+gold_main,D0@shared | width = width <= 5,142,297,0.6665,901,318,584
+gold_main,D0@shared | width = width >= 10,14,26,0.684,87,38,43
+gold_main,D1@shared | subjects = 1 subject,185,389,0.7124,1199,222,746
+gold_main,D1@shared | subjects = 2+ subjects,65,202,0.6059,515,175,495
+gold_main,D1@shared | violation = no violation,249,588,0.6792,1714,393,1226
+gold_main,D1@shared | violation = violation,1,3,0.0,0,4,15
+gold_main,D1@shared | width = width 6-9,94,268,0.6737,749,134,591
+gold_main,D1@shared | width = width <= 5,142,297,0.6752,880,242,605
+gold_main,D1@shared | width = width >= 10,14,26,0.7202,85,21,45
+gold_main,D2@shared | subjects = 1 subject,185,389,0.712,1197,220,748
+gold_main,D2@shared | subjects = 2+ subjects,65,202,0.6107,513,157,497
+gold_main,D2@shared | violation = no violation,249,588,0.6808,1710,373,1230
+gold_main,D2@shared | violation = violation,1,3,0.0,0,4,15
+gold_main,D2@shared | width = width 6-9,94,268,0.674,749,133,591
+gold_main,D2@shared | width = width <= 5,142,297,0.6781,876,223,609
+gold_main,D2@shared | width = width >= 10,14,26,0.7202,85,21,45
+gold_main,D2@own | subjects = 1 subject,185,389,0.7188,1250,283,695
+gold_main,D2@own | subjects = 2+ subjects,65,202,0.6246,550,201,460
+gold_main,D2@own | violation = no violation,249,588,0.6895,1799,479,1141
+gold_main,D2@own | violation = violation,1,3,0.08,1,5,14
+gold_main,D2@own | width = width 6-9,94,268,0.6911,800,175,540
+gold_main,D2@own | width = width <= 5,142,297,0.6803,913,286,572
+gold_main,D2@own | width = width >= 10,14,26,0.725,87,23,43

@@ -1,0 +1,13 @@
+step,stratum,n_in_stratum,table,removed_edge,removed_property,removed_score,gold_of_removed_pair,kept_edge,kept_property,kept_score,kept_correct
+D0->D1 one-parent,FP removed,43,List_of_women's_Twenty20_International_cricket_grounds,col1 'Ground' -> col3 'Country',country (P17),0.398,none,col2 'City' -> col3 'Country',country (P17),0.662,True
+D0->D1 one-parent,FP removed,43,ASKY_Airlines,col3 'ICAO' -> col2 'IATA',IATA airport code (P238),0.408,none,col4 'Airport' -> col2 'IATA',IATA airport code (P238),0.835,True
+D0->D1 one-parent,FP removed,43,USA_Today_All-USA_high_school_football_team,col0 'Player' -> col3 'Hometown',place of birth (P19),0.432,none,col2 'School' -> col3 'Hometown',located in the administrative territorial entity (P131),0.571,True
+D0->D1 one-parent,TP removed,2,List_of_2009_albums?ref=1.3_2,col2 'Album' -> col3 'Genre',P136 (P136),0.666,P136 (P136),col1 'Artist' -> col3 'Genre',P136 (P136),0.764,False
+D0->D1 one-parent,TP removed,2,Football_League_system_in_Saudi_Arabia,col2 'Stadium' -> col1 'Location',located in the administrative territorial entity (P131),0.31,located in the administrative territorial entity (P131),col0 'Club' -> col1 'Location',headquarters location (P159),0.86,False
+D1->D2 cycle removal,FP removed,6,2010–11_HockeyAllsvenskan_season,col2 'Arena' -> col0 'Team',P276 (P276),0.352,none,col0 'Team' -> col2 'Arena',home venue (P115),0.846,True
+D1->D2 cycle removal,FP removed,6,West_Air_(China),col3 'ICAO' -> col4 'Airport',P931 (P931),0.761,none,col4 'Airport' -> col1 'City',P931 (P931),0.873,True
+D1->D2 cycle removal,FP removed,6,West_Air_(China),col3 'ICAO' -> col4 'Airport',P931 (P931),0.761,none,col4 'Airport' -> col3 'ICAO',ICAO airport code (P239),0.857,True
+D1->D2 cycle removal,FP removed,6,West_Air_(China),col3 'ICAO' -> col4 'Airport',P931 (P931),0.761,none,col4 'Airport' -> col2 'IATA',IATA airport code (P238),0.851,True
+D1->D2 cycle removal,FP removed,6,Football_League_system_in_Saudi_Arabia,col2 'Stadium' -> col0 'Club',occupant (P466),0.301,none,col0 'Club' -> col1 'Location',headquarters location (P159),0.86,False
+D1->D2 cycle removal,FP removed,6,Football_League_system_in_Saudi_Arabia,col2 'Stadium' -> col0 'Club',occupant (P466),0.301,none,col0 'Club' -> col2 'Stadium',home venue (P115),0.801,True
+D1->D2 cycle removal,TP removed,1,Districts_of_Uzbekistan,col1 'District name' -> col2 'District capital',capital (P36),0.509,capital (P36),col2 'District capital' -> col1 'District name',located in the administrative territorial entity (P131),0.594,False

@@ -1,0 +1,45 @@
+{
+ "dataset": "wikidatatables",
+ "entities": "gold",
+ "protocol": "valid_to_test",
+ "headers": "verbatim",
+ "prior": "off",
+ "seeds": [
+  0
+ ],
+ "n_tables_evaluated": 9917,
+ "n_columns_evaluated": 12331,
+ "flint": [
+  {
+   "cta_micro_f1": 0.9347514676404951,
+   "cta_micro_p": 0.9353966996914082,
+   "cta_micro_r": 0.9341071251317816,
+   "cta_macro_f1": 0.8720995219944587,
+   "cta_macro_p": 0.8442339467580923,
+   "cta_macro_r": 0.9298317380928373
+  }
+ ],
+ "flint_micro_f1_mean": 0.9347514676404951,
+ "flint_micro_f1_sd": 0.0,
+ "counting": {
+  "cta_micro_f1": 0.9241399521201055,
+  "cta_micro_p": 0.9247778593470847,
+  "cta_micro_r": 0.9235029243370367,
+  "cta_macro_f1": 0.8602847272936803,
+  "cta_macro_p": 0.8326233958522403,
+  "cta_macro_r": 0.9175906268696852
+ },
+ "grams_algorithm": {
+  "cta_micro_f1": 0.931960329478596,
+  "cta_micro_p": 0.9326036348871203,
+  "cta_micro_r": 0.9313179109561268,
+  "cta_macro_f1": 0.8696147091910476,
+  "cta_macro_p": 0.841887968471648,
+  "cta_macro_r": 0.9270570279990588
+ },
+ "sign_test_vs_grams_algorithm": {
+  "wins": 305,
+  "losses": 108,
+  "p": 0.0
+ }
+}

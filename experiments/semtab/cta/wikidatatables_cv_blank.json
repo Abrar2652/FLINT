@@ -1,0 +1,81 @@
+{
+ "dataset": "wikidatatables",
+ "entities": "gold",
+ "protocol": "cv",
+ "headers": "blank",
+ "prior": "on",
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "n_tables_evaluated": 10417,
+ "n_columns_evaluated": 12954,
+ "flint": [
+  {
+   "cta_micro_f1": 0.9377164234676142,
+   "cta_micro_p": 0.9383325314988019,
+   "cta_micro_r": 0.9371011239771498,
+   "cta_macro_f1": 0.873466899034088,
+   "cta_macro_p": 0.8452052382323766,
+   "cta_macro_r": 0.9321195686538032
+  },
+  {
+   "cta_micro_f1": 0.9373526986211425,
+   "cta_micro_p": 0.937968567674113,
+   "cta_micro_r": 0.9367376377952755,
+   "cta_macro_f1": 0.8730498479682937,
+   "cta_macro_p": 0.8447846564909923,
+   "cta_macro_r": 0.9316967053854277
+  },
+  {
+   "cta_micro_f1": 0.9378265003282995,
+   "cta_micro_p": 0.9384426806833115,
+   "cta_micro_r": 0.937211128608924,
+   "cta_macro_f1": 0.8737372231837153,
+   "cta_macro_p": 0.8455047646475312,
+   "cta_macro_r": 0.9323212901987136
+  },
+  {
+   "cta_micro_f1": 0.9369178448109381,
+   "cta_micro_p": 0.9375334281518126,
+   "cta_micro_r": 0.9363030693222171,
+   "cta_macro_f1": 0.8726850017690863,
+   "cta_macro_p": 0.8444394227384723,
+   "cta_macro_r": 0.9313204102268727
+  },
+  {
+   "cta_micro_f1": 0.9366470171101927,
+   "cta_micro_p": 0.9372624225090825,
+   "cta_micro_r": 0.9360324193299367,
+   "cta_macro_f1": 0.8723484845376377,
+   "cta_macro_p": 0.8441601836741224,
+   "cta_macro_r": 0.9308539771527311
+  }
+ ],
+ "flint_micro_f1_mean": 0.9372920968676374,
+ "flint_micro_f1_sd": 0.0005063361507318879,
+ "counting": {
+  "cta_micro_f1": 0.9243957019813834,
+  "cta_micro_p": 0.9250030578959573,
+  "cta_micro_r": 0.9237891431218156,
+  "cta_macro_f1": 0.859959692498983,
+  "cta_macro_p": 0.832093329813446,
+  "cta_macro_r": 0.917735072157691
+ },
+ "grams_algorithm": {
+  "cta_micro_f1": 0.9323997342705959,
+  "cta_micro_p": 0.9330123490762928,
+  "cta_micro_r": 0.9317879234213371,
+  "cta_macro_f1": 0.8694629113216948,
+  "cta_macro_p": 0.8415227592717034,
+  "cta_macro_r": 0.9273886416434675
+ },
+ "sign_test_vs_grams_algorithm": {
+  "wins": 718,
+  "losses": 807,
+  "p": 0.022663709112382247
+ }
+}

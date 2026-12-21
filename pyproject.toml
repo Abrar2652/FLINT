@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "flint"
+version = "0.1.0"
+description = "FLINT: semantic table interpretation (column types and column properties) with gradient-boosted rankers and structural decoding"
+requires-python = ">=3.11"
+dependencies = [
+  "numpy>=2.0",
+  "scipy>=1.11",
+  "scikit-learn>=1.5",
+  "networkx>=3.2",
+  "threadpoolctl>=3.5",
+  "torch>=2.4",
+  "sentence-transformers>=3.0",
+  "transformers>=4.45",
+  "huggingface-hub>=0.25",
+  "sem-desc>=6.19",
+  "matplotlib>=3.8",
+  "pandas>=2.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.4", "ruff>=0.4", "black>=24.0"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+norecursedirs = ["data", "experiments", ".git", "*.egg-info"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.black]
+line-length = 100

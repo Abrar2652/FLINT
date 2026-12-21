@@ -1,0 +1,80 @@
+{
+ "dataset": "hardtables",
+ "entities": "gold",
+ "protocol": "cv",
+ "headers": "verbatim",
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "n_tables_evaluated": 3890,
+ "n_columns_evaluated": 4751,
+ "flint": [
+  {
+   "cta_micro_f1": 0.9509466035154195,
+   "cta_micro_p": 0.9510467031578947,
+   "cta_micro_r": 0.9508465249421175,
+   "cta_macro_f1": 0.8669329396498959,
+   "cta_macro_p": 0.8288979537275064,
+   "cta_macro_r": 0.946849796058269
+  },
+  {
+   "cta_micro_f1": 0.9490523439637935,
+   "cta_micro_p": 0.9491522442105265,
+   "cta_micro_r": 0.9489524647442644,
+   "cta_macro_f1": 0.8653103853592852,
+   "cta_macro_p": 0.8273313573264781,
+   "cta_macro_r": 0.9450417257926307
+  },
+  {
+   "cta_micro_f1": 0.9500705694137459,
+   "cta_micro_p": 0.9501705768421053,
+   "cta_micro_r": 0.9499705830351505,
+   "cta_macro_f1": 0.8661991950055086,
+   "cta_macro_p": 0.8283232493573265,
+   "cta_macro_r": 0.9456694361610969
+  },
+  {
+   "cta_micro_f1": 0.9498917335017367,
+   "cta_micro_p": 0.9499917221052632,
+   "cta_micro_r": 0.9497917659440118,
+   "cta_macro_f1": 0.8661331889664178,
+   "cta_macro_p": 0.8281681079691517,
+   "cta_macro_r": 0.9458476281062553
+  },
+  {
+   "cta_micro_f1": 0.9490749268498052,
+   "cta_micro_p": 0.9491748294736841,
+   "cta_micro_r": 0.9489750452536307,
+   "cta_macro_f1": 0.8651188812176113,
+   "cta_macro_p": 0.8272361542416453,
+   "cta_macro_r": 0.9446099760068551
+  }
+ ],
+ "flint_micro_f1_mean": 0.9498072354489001,
+ "flint_micro_f1_sd": 0.0007875248135096364,
+ "counting": {
+  "cta_micro_f1": 0.914642509209557,
+  "cta_micro_p": 0.9147387873684211,
+  "cta_micro_r": 0.9145462513155126,
+  "cta_macro_f1": 0.8332968262945282,
+  "cta_macro_p": 0.7967608671808055,
+  "cta_macro_r": 0.9098689648671808
+ },
+ "grams_algorithm": {
+  "cta_micro_f1": 0.9187512388169666,
+  "cta_micro_p": 0.9188479494736842,
+  "cta_micro_r": 0.9186545485161018,
+  "cta_macro_f1": 0.8378073180723875,
+  "cta_macro_p": 0.8011412802056556,
+  "cta_macro_r": 0.9146881096829477
+ },
+ "sign_test_vs_grams_algorithm": {
+  "wins": 407,
+  "losses": 104,
+  "p": 0.0
+ }
+}

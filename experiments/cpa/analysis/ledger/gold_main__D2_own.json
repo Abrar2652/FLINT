@@ -1,0 +1,4224 @@
+{
+ "run": "gold_main",
+ "decoder": "D2@own",
+ "n_gold": 591,
+ "n_seeds": 5,
+ "per_seed": [
+  {
+   "1a": 0,
+   "1b": 5,
+   "1c": 0,
+   "1d": 86,
+   "1e": 37,
+   "2": 48,
+   "3": 38,
+   "4": 11,
+   "5": 366,
+   "fp": 89
+  },
+  {
+   "1a": 0,
+   "1b": 5,
+   "1c": 0,
+   "1d": 86,
+   "1e": 37,
+   "2": 48,
+   "3": 43,
+   "4": 11,
+   "5": 361,
+   "fp": 94
+  },
+  {
+   "1a": 0,
+   "1b": 5,
+   "1c": 0,
+   "1d": 86,
+   "1e": 37,
+   "2": 49,
+   "3": 38,
+   "4": 15,
+   "5": 361,
+   "fp": 102
+  },
+  {
+   "1a": 0,
+   "1b": 5,
+   "1c": 0,
+   "1d": 86,
+   "1e": 37,
+   "2": 52,
+   "3": 41,
+   "4": 15,
+   "5": 355,
+   "fp": 100
+  },
+  {
+   "1a": 0,
+   "1b": 5,
+   "1c": 0,
+   "1d": 86,
+   "1e": 37,
+   "2": 52,
+   "3": 41,
+   "4": 13,
+   "5": 357,
+   "fp": 99
+  }
+ ],
+ "mean": {
+  "1a": 0.0,
+  "1b": 5.0,
+  "1c": 0.0,
+  "1d": 86.0,
+  "1e": 37.0,
+  "2": 49.8,
+  "3": 40.2,
+  "4": 13.0,
+  "5": 360.0,
+  "fp": 96.8
+ },
+ "coverage": 0.7834179357021996,
+ "recall": 0.6091370558375635,
+ "unavailable_loss": 0.21658206429780036,
+ "downstream_loss": 0.17428087986463614,
+ "unavailable_share_of_misses": 0.5541125541125542,
+ "per_relation": {
+  "11th_Lok_Sabha|3|1|P768": [
+   "1d",
+   "1d",
+   "1d",
+   "1d",
+   "1d"
+  ],
+  "11th_Lok_Sabha|3|4|P102": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "12th_Lok_Sabha|3|1|P768": [
+   "1d",
+   "1d",
+   "1d",
+   "1d",
+   "1d"
+  ],
+  "12th_Lok_Sabha|3|4|P102": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "17th_Saskatchewan_Legislature|2|1|P768": [
+   "1d",
+   "1d",
+   "1d",
+   "1d",
+   "1d"
+  ],
+  "17th_Saskatchewan_Legislature|2|3|P102": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "1946_in_Michigan|1|2|P131": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "1946_in_Michigan|1|3|P1082": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "1946_in_Michigan|1|4|P1082": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "1946_in_Michigan|1|5|P1082": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "1950\u201351_La_Liga|0|2|P115": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "1950\u201351_La_Liga|2|1|P131": [
+   "5",
+   "3",
+   "4",
+   "2",
+   "2"
+  ],
+  "1958_European_Athletics_Championships_\u2013_Men's_hammer_throw|1|2|P27": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "1958_in_Michigan|1|2|P131": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "1958_in_Michigan|1|3|P1082": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "1958_in_Michigan|1|4|P1082": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "1958_in_Michigan|1|5|P1082": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "1967_NFL/AFL_Draft|1|0|P54": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "1967_NFL/AFL_Draft|1|2|P413": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "1967_NFL/AFL_Draft|1|3|P69": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "1967_NFL/AFL_Draft|3|4|P463": [
+   "1e",
+   "1e",
+   "1e",
+   "1e",
+   "1e"
+  ],
+  "1968_NFL/AFL_Draft|2|1|P54": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "1968_NFL/AFL_Draft|2|3|P413": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "1968_NFL/AFL_Draft|2|4|P69": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "1969_European_Athletics_Championships_\u2013_Women's_pentathlon|1|2|P27": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "1972_European_Athletics_Indoor_Championships_\u2013_Men's_shot_put|1|2|P27": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "1975_in_Japanese_television|0|1|P449": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "1975_in_Japanese_television|0|2|P582": [
+   "1e",
+   "1e",
+   "1e",
+   "1e",
+   "1e"
+  ],
+  "1975_in_Japanese_television|0|3|P136": [
+   "3",
+   "3",
+   "5",
+   "3",
+   "5"
+  ],
+  "1976_European_Athletics_Indoor_Championships_\u2013_Men's_60_metres|2|3|P27": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "1979_in_Michigan|1|2|P131": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "1979_in_Michigan|1|3|P1082": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "1979_in_Michigan|1|4|P1082": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "1979_in_Michigan|1|5|P1082": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "1980_PGA_Championship|1|2|P27": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "1981_NASCAR_Winston_Cup_Series|2|1|P585": [
+   "1d",
+   "1d",
+   "1d",
+   "1d",
+   "1d"
+  ],
+  "1981_NASCAR_Winston_Cup_Series|2|3|P276": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "1981_NASCAR_Winston_Cup_Series|2|4|P1346": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "1985_PGA_Championship|1|2|P27": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "1987_World_Championships_in_Athletics_\u2013_Men's_high_jump|2|3|P27": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "1990_U.S._Women's_Open_Golf_Championship|1|2|P27": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "1992_Cricket_World_Cup_statistics|0|1|P54": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "1992_IAAF_World_Cross_Country_Championships_\u2013_Senior_women's_race|1|2|P27": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "1992_Major_League_Baseball_draft|1|0|P1836": [
+   "1d",
+   "1d",
+   "1d",
+   "1d",
+   "1d"
+  ],
+  "1992_Major_League_Baseball_draft|1|2|P647": [
+   "1d",
+   "1d",
+   "1d",
+   "1d",
+   "1d"
+  ],
+  "1992_Major_League_Baseball_draft|1|3|P413": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "1992_Major_League_Baseball_draft|1|4|P69": [
+   "2",
+   "2",
+   "2",
+   "2",
+   "2"
+  ],
+  "1992_U.S._Women's_Open_Golf_Championship|0|1|P27": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "1994\u201395_Coventry_City_F.C._season|2|0|P582": [
+   "1d",
+   "1d",
+   "1d",
+   "1d",
+   "1d"
+  ],
+  "1994\u201395_Coventry_City_F.C._season|2|1|P413": [
+   "1e",
+   "1e",
+   "1e",
+   "1e",
+   "1e"
+  ],
+  "1994\u201395_Coventry_City_F.C._season|2|3|P54": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "1995_IAAF_World_Indoor_Championships_\u2013_Women's_long_jump|1|2|P27": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "1995\u201396_Birmingham_City_F.C._season|1|0|P582": [
+   "1d",
+   "1d",
+   "1d",
+   "1d",
+   "1d"
+  ],
+  "1995\u201396_Birmingham_City_F.C._season|1|2|P54": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "1997_IAAF_World_Indoor_Championships_\u2013_Men's_heptathlon|2|3|P27": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "1998_Open_Championship|1|2|P27": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "1999_AFL_draft|2|1|P1836": [
+   "1d",
+   "1d",
+   "1d",
+   "1d",
+   "1d"
+  ],
+  "1999_AFL_draft|2|3|P54": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "1999_AFL_draft|2|4|P647": [
+   "1d",
+   "1d",
+   "1d",
+   "1d",
+   "1d"
+  ],
+  "1st_Parliament_of_Ontario|1|0|P768": [
+   "1d",
+   "1d",
+   "1d",
+   "1d",
+   "1d"
+  ],
+  "1st_Parliament_of_Ontario|1|2|P102": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "2000_European_Athletics_Indoor_Championships_\u2013_Men's_1500_metres|2|3|P27": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "2000_European_Judo_Championships|1|2|P27": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "2000\u201301_Primera_Divisi\u00f3n_A_season|0|1|P115": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "2000\u201301_Primera_Divisi\u00f3n_A_season|1|2|P1083": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "2000\u201301_Primera_Divisi\u00f3n_A_season|1|3|P131": [
+   "5",
+   "4",
+   "4",
+   "4",
+   "2"
+  ],
+  "2002_European_Judo_Championships|1|2|P27": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "2002\u201303_FA_Premier_League|0|2|P115": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "2002\u201303_FA_Premier_League|2|1|P276": [
+   "5",
+   "2",
+   "2",
+   "2",
+   "2"
+  ],
+  "2002\u201303_FA_Premier_League|2|3|P1083": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "2004\u201305_Port_Vale_F.C._season|3|0|P582": [
+   "1d",
+   "1d",
+   "1d",
+   "1d",
+   "1d"
+  ],
+  "2004\u201305_Port_Vale_F.C._season|3|1|P413": [
+   "1e",
+   "1e",
+   "1e",
+   "1e",
+   "1e"
+  ],
+  "2004\u201305_Port_Vale_F.C._season|3|2|P27": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "2004\u201305_Port_Vale_F.C._season|3|4|P54": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "2005_Asian_Athletics_Championships_\u2013_Men's_100_metres|2|3|P27": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "2006_Ibero-American_Championships_in_Athletics_\u2013_Results|1|2|P27": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "2006_in_Japanese_television|0|1|P449": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "2006_in_Japanese_television|0|2|P577": [
+   "1e",
+   "1e",
+   "1e",
+   "1e",
+   "1e"
+  ],
+  "2006_in_Japanese_television|0|3|P136": [
+   "3",
+   "3",
+   "3",
+   "3",
+   "3"
+  ],
+  "2007_European_Judo_Championships|1|2|P27": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "2008_UEC_European_Track_Championships_\u2013_Women's_under-23_individual_pursuit|1|2|P27": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "2009_European_Team_Championships_Super_League|1|2|P27": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "2009_UCI_Track_Cycling_World_Championships_\u2013_Men's_individual_pursuit|1|2|P27": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "2009_World_Fencing_Championships|1|2|P27": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "2009\u201310_Juventus_F.C._season|3|1|P413": [
+   "1e",
+   "1e",
+   "1e",
+   "1e",
+   "1e"
+  ],
+  "2009\u201310_Juventus_F.C._season|3|2|P27": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "2009\u201310_Juventus_F.C._season|3|4|P54": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "2009\u201310_Juventus_F.C._season|3|6|P582": [
+   "1d",
+   "1d",
+   "1d",
+   "1d",
+   "1d"
+  ],
+  "2010_in_British_television|1|0|P577": [
+   "1e",
+   "1e",
+   "1e",
+   "1e",
+   "1e"
+  ],
+  "2010_in_British_television|1|2|P449": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "2010\u201311_HockeyAllsvenskan_season|0|2|P115": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "2010\u201311_HockeyAllsvenskan_season|2|1|P276": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "2010\u201311_HockeyAllsvenskan_season|2|3|P1083": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "2011_ASP_World_Tour|1|2|P27": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "2011_European_Team_Championships_Super_League|1|2|P27": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "2011_LPGA_Championship|1|2|P27": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "2011\u201312_EIHL_season|0|2|P505": [
+   "1d",
+   "1d",
+   "1d",
+   "1d",
+   "1d"
+  ],
+  "2011\u201312_EIHL_season|0|3|P580": [
+   "1d",
+   "1d",
+   "1d",
+   "1d",
+   "1d"
+  ],
+  "2011\u201312_EIHL_season|0|4|P286": [
+   "1d",
+   "1d",
+   "1d",
+   "1d",
+   "1d"
+  ],
+  "2011\u201312_EIHL_season|0|5|P634": [
+   "1d",
+   "1d",
+   "1d",
+   "1d",
+   "1d"
+  ],
+  "2011\u201312_EIHL_season|0|6|P634": [
+   "1d",
+   "1d",
+   "1d",
+   "1d",
+   "1d"
+  ],
+  "2011\u201312_EIHL_season|0|7|P634": [
+   "1d",
+   "1d",
+   "1d",
+   "1d",
+   "1d"
+  ],
+  "2011\u201312_EIHL_season|1|0|P466": [
+   "2",
+   "2",
+   "2",
+   "2",
+   "2"
+  ],
+  "2011\u201312_Southeastern_Conference_men's_basketball_season|2|1|P1836": [
+   "1d",
+   "1d",
+   "1d",
+   "1d",
+   "1d"
+  ],
+  "2011\u201312_Southeastern_Conference_men's_basketball_season|2|3|P413": [
+   "1e",
+   "1e",
+   "1e",
+   "1e",
+   "1e"
+  ],
+  "2011\u201312_Southeastern_Conference_men's_basketball_season|2|4|P27": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "2011\u201312_Southeastern_Conference_men's_basketball_season|2|5|P647": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "2011\u201312_Southeastern_Conference_men's_basketball_season|2|6|P54": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "2012_KHL_Junior_Draft|1|0|P1836": [
+   "1d",
+   "1d",
+   "1d",
+   "1d",
+   "1d"
+  ],
+  "2012_KHL_Junior_Draft|1|2|P413": [
+   "1e",
+   "1e",
+   "1e",
+   "1e",
+   "1e"
+  ],
+  "2012_KHL_Junior_Draft|1|3|P27": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "2012_KHL_Junior_Draft|1|4|P647": [
+   "1e",
+   "1e",
+   "1e",
+   "1e",
+   "1e"
+  ],
+  "2012_KHL_Junior_Draft|1|5|P54": [
+   "2",
+   "2",
+   "2",
+   "2",
+   "3"
+  ],
+  "2012\u201313_Bologna_F.C._1909_season|3|0|P580": [
+   "1d",
+   "1d",
+   "1d",
+   "1d",
+   "1d"
+  ],
+  "2012\u201313_Bologna_F.C._1909_season|3|1|P413": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "2012\u201313_Bologna_F.C._1909_season|3|2|P27": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "2012\u201313_Bologna_F.C._1909_season|3|5|P54": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "2013_Campeonato_Cearense|0|1|P159": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "2013\u201314_Canberra_United_W-League_season|3|1|P413": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "2013\u201314_Canberra_United_W-League_season|3|2|P27": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "2013\u201314_Frauen-Bundesliga|0|1|P159": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "2013\u201314_Frauen-Bundesliga|0|2|P115": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "2013\u201314_Segunda_Divisi\u00f3n_B|0|1|P571": [
+   "5",
+   "5",
+   "5",
+   "3",
+   "5"
+  ],
+  "2013\u201314_Segunda_Divisi\u00f3n_B|0|3|P115": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "2013\u201314_Segunda_Divisi\u00f3n_B|0|5|P5995": [
+   "1e",
+   "1e",
+   "1e",
+   "1e",
+   "1e"
+  ],
+  "2013\u201314_Segunda_Divisi\u00f3n_B|0|6|P859": [
+   "1e",
+   "1e",
+   "1e",
+   "1e",
+   "1e"
+  ],
+  "2013\u201314_Segunda_Divisi\u00f3n_B|3|2|P276": [
+   "2",
+   "2",
+   "2",
+   "2",
+   "2"
+  ],
+  "2013\u201314_Segunda_Divisi\u00f3n_B|3|4|P1083": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "2014_Korea_National_League|0|2|P115": [
+   "2",
+   "2",
+   "2",
+   "2",
+   "2"
+  ],
+  "2014_Korea_National_League|2|1|P276": [
+   "2",
+   "2",
+   "2",
+   "2",
+   "2"
+  ],
+  "2014_Korea_National_League|2|3|P1083": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "2015_Open_Championship|0|1|P27": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "2015_Open_Championship|2|0|P1346": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "2015_UEC_European_Track_Championships_\u2013_Women's_scratch|1|2|P27": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "2016_African_Championships_in_Athletics_\u2013_Women's_400_metres|2|3|P27": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "2016_FINA_World_Swimming_Championships_(25_m)_\u2013_Women's_100_metre_individual_medley|3|4|P27": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "2016_FINA_World_Swimming_Championships_(25_m)_\u2013_Women's_400_metre_individual_medley|3|4|P27": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "2016_FIVB_Volleyball_World_League_squads|1|2|P569": [
+   "3",
+   "3",
+   "3",
+   "3",
+   "3"
+  ],
+  "2016_FIVB_Volleyball_World_League_squads|1|3|P2048": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "2016_FIVB_Volleyball_World_League_squads|1|4|P2067": [
+   "3",
+   "3",
+   "3",
+   "3",
+   "3"
+  ],
+  "2016_FIVB_Volleyball_World_League_squads|1|7|P54": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "2016_IAAF_World_Indoor_Championships_\u2013_Men's_1500_metres|2|3|P27": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "2016_IAAF_World_Indoor_Championships_\u2013_Men's_400_metres|2|3|P27": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "2016_Indonesia_Soccer_Championship_A|0|2|P115": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "2016_Indonesia_Soccer_Championship_A|2|1|P131": [
+   "5",
+   "2",
+   "5",
+   "2",
+   "2"
+  ],
+  "2016_Indonesia_Soccer_Championship_A|2|3|P1083": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "2016_in_UFC|1|2|P585": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "2016_in_UFC|1|3|P276": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "2016_in_UFC|1|5|P1132": [
+   "1d",
+   "1d",
+   "1d",
+   "1d",
+   "1d"
+  ],
+  "2016_in_UFC|3|4|P276": [
+   "2",
+   "2",
+   "2",
+   "2",
+   "2"
+  ],
+  "2016\u201317_ABA_League|0|2|P115": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "2016\u201317_ABA_League|2|1|P276": [
+   "2",
+   "2",
+   "2",
+   "2",
+   "2"
+  ],
+  "2016\u201317_ABA_League|2|3|P1083": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "2016\u201317_Hoofdklasse|0|2|P115": [
+   "1d",
+   "1d",
+   "1d",
+   "1d",
+   "1d"
+  ],
+  "2016\u201317_Hoofdklasse|2|1|P131": [
+   "3",
+   "3",
+   "4",
+   "4",
+   "5"
+  ],
+  "2016\u201317_Hoofdklasse|2|3|P1083": [
+   "5",
+   "5",
+   "4",
+   "4",
+   "4"
+  ],
+  "2016\u201317_KML_season|0|1|P159": [
+   "5",
+   "5",
+   "2",
+   "2",
+   "2"
+  ],
+  "2016\u201317_KML_season|0|2|P115": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "2016\u201317_KML_season|2|3|P1083": [
+   "1e",
+   "1e",
+   "1e",
+   "1e",
+   "1e"
+  ],
+  "2016\u201317_Pro_A_season|0|2|P115": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "2016\u201317_Pro_A_season|2|1|P131": [
+   "2",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "2016\u201317_Pro_A_season|2|3|P1083": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "2017_Asian_Athletics_Championships_\u2013_Men's_200_metres|2|3|P27": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "2017_European_Team_Championships_Super_League|3|4|P27": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "2017_Senior_Open_Championship|1|2|P27": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "2017\u201318_Bundesliga|0|1|P159": [
+   "3",
+   "3",
+   "5",
+   "4",
+   "4"
+  ],
+  "2017\u201318_Bundesliga|0|2|P115": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "2017\u201318_Bundesliga|2|3|P1083": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "2018_AFF_Futsal_Championship|0|1|P127": [
+   "2",
+   "2",
+   "2",
+   "2",
+   "2"
+  ],
+  "2018_Angelique_Kerber_tennis_season|1|2|P276": [
+   "2",
+   "2",
+   "2",
+   "2",
+   "2"
+  ],
+  "2018_Angelique_Kerber_tennis_season|1|3|P361": [
+   "3",
+   "5",
+   "3",
+   "3",
+   "3"
+  ],
+  "2018_IAAF_Continental_Cup_\u2013_Results|1|2|P27": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "2018\u201319_Cheltenham_Town_F.C._season|3|0|P582": [
+   "1d",
+   "1d",
+   "1d",
+   "1d",
+   "1d"
+  ],
+  "2018\u201319_Cheltenham_Town_F.C._season|3|1|P413": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "2018\u201319_Cheltenham_Town_F.C._season|3|2|P27": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "2018\u201319_Cheltenham_Town_F.C._season|3|4|P54": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "2018\u201319_Walsall_F.C._season|3|0|P580": [
+   "1d",
+   "1d",
+   "1d",
+   "1d",
+   "1d"
+  ],
+  "2018\u201319_Walsall_F.C._season|3|1|P413": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "2018\u201319_Walsall_F.C._season|3|2|P27": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "2018\u201319_Walsall_F.C._season|3|4|P54": [
+   "1e",
+   "1e",
+   "1e",
+   "1e",
+   "1e"
+  ],
+  "2018\u201319_West_Bromwich_Albion_F.C._season|3|0|P580": [
+   "1d",
+   "1d",
+   "1d",
+   "1d",
+   "1d"
+  ],
+  "2018\u201319_West_Bromwich_Albion_F.C._season|3|1|P413": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "2018\u201319_West_Bromwich_Albion_F.C._season|3|2|P27": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "2018\u201319_West_Bromwich_Albion_F.C._season|3|4|P54": [
+   "5",
+   "5",
+   "3",
+   "5",
+   "5"
+  ],
+  "2018\u201319_West_Bromwich_Albion_F.C._season|3|5|P582": [
+   "1d",
+   "1d",
+   "1d",
+   "1d",
+   "1d"
+  ],
+  "2019_Senior_Open_Championship|1|2|P27": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "2019_in_American_music|1|2|P175": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "2019_in_American_music|1|3|P136": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "24th_Parliament_of_British_Columbia|1|2|P768": [
+   "1d",
+   "1d",
+   "1d",
+   "1d",
+   "1d"
+  ],
+  "24th_Parliament_of_British_Columbia|1|3|P102": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "24th_Quebec_Legislature|1|2|P102": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "24th_Quebec_Legislature|1|3|P768": [
+   "1d",
+   "1d",
+   "1d",
+   "1d",
+   "1d"
+  ],
+  "27th_Quebec_Legislature|1|2|P102": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "27th_Quebec_Legislature|1|3|P768": [
+   "1d",
+   "1d",
+   "1d",
+   "1d",
+   "1d"
+  ],
+  "29th_Quebec_Legislature|1|2|P102": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "29th_Quebec_Legislature|1|3|P768": [
+   "1d",
+   "1d",
+   "1d",
+   "1d",
+   "1d"
+  ],
+  "34th_Parliament_of_British_Columbia|1|2|P768": [
+   "1d",
+   "1d",
+   "1d",
+   "1d",
+   "1d"
+  ],
+  "34th_Parliament_of_British_Columbia|1|3|P102": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "35th_Quebec_Legislature|1|2|P102": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "35th_Quebec_Legislature|1|3|P768": [
+   "1d",
+   "1d",
+   "1d",
+   "1d",
+   "1d"
+  ],
+  "40th_General_Assembly_of_Newfoundland|0|1|P768": [
+   "1d",
+   "1d",
+   "1d",
+   "1d",
+   "1d"
+  ],
+  "40th_General_Assembly_of_Newfoundland|0|2|P102": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "56th_New_Brunswick_Legislature|1|2|P102": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "56th_New_Brunswick_Legislature|1|3|P768": [
+   "1d",
+   "1d",
+   "1d",
+   "1d",
+   "1d"
+  ],
+  "59th_General_Assembly_of_Nova_Scotia|2|1|P768": [
+   "1d",
+   "1d",
+   "1d",
+   "1d",
+   "1d"
+  ],
+  "59th_General_Assembly_of_Nova_Scotia|2|3|P102": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "AB_Aerotransport|1|0|P176": [
+   "3",
+   "2",
+   "3",
+   "3",
+   "2"
+  ],
+  "AB_Aerotransport|1|3|P580": [
+   "1d",
+   "1d",
+   "1d",
+   "1d",
+   "1d"
+  ],
+  "AB_Aerotransport|1|4|P582": [
+   "1d",
+   "1d",
+   "1d",
+   "1d",
+   "1d"
+  ],
+  "ASKY_Airlines|0|1|P17": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "ASKY_Airlines|4|0|P931": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "ASKY_Airlines|4|2|P238": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "ASKY_Airlines|4|3|P239": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Aashirvad_Cinemas|1|2|P577": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Aashirvad_Cinemas|1|3|P57": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Aashirvad_Cinemas|1|4|P2130": [
+   "1e",
+   "1e",
+   "1e",
+   "1e",
+   "1e"
+  ],
+  "Aashirvad_Cinemas|1|5|P2142": [
+   "1e",
+   "1e",
+   "1e",
+   "1e",
+   "1e"
+  ],
+  "Air_Zimbabwe|1|0|P17": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Air_Zimbabwe|2|1|P931": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Alex_Chu|1|0|P580": [
+   "2",
+   "5",
+   "5",
+   "5",
+   "2"
+  ],
+  "Alex_Chu|1|2|P453": [
+   "1d",
+   "1d",
+   "1d",
+   "1d",
+   "1d"
+  ],
+  "Alex_Chu|1|3|P449": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "American_Idols_Live!_Tour_2003|1|2|P17": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "American_Idols_Live!_Tour_2003|3|1|P276": [
+   "2",
+   "5",
+   "5",
+   "5",
+   "2"
+  ],
+  "Amreli_(Lok_Sabha_constituency)|1|0|P585": [
+   "1d",
+   "1d",
+   "1d",
+   "1d",
+   "1d"
+  ],
+  "Amreli_(Lok_Sabha_constituency)|1|2|P102": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Athletics_at_the_1987_Pan_American_Games_\u2013_Men's_800_metres|2|3|P27": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Athletics_at_the_1995_Summer_Universiade_\u2013_Women's_400_metres|2|3|P27": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Athletics_at_the_2001_Summer_Universiade_\u2013_Men's_shot_put|2|3|P27": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Athletics_at_the_2007_Pan_American_Games_\u2013_Men's_200_metres|2|3|P27": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Athletics_at_the_2007_Summer_Universiade_\u2013_Men's_100_metres|2|3|P27": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Athletics_at_the_2007_Summer_Universiade_\u2013_Men's_400_metres|2|3|P27": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Athletics_at_the_2007_Summer_Universiade_\u2013_Men's_decathlon|1|2|P27": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Athletics_at_the_2011_Summer_Universiade_\u2013_Men's_long_jump|1|2|P27": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Athletics_at_the_2015_Summer_Universiade_\u2013_Women's_400_metres|2|3|P27": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Athletics_at_the_2019_African_Games_\u2013_Men's_10,000_metres|1|2|P27": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Avant_que_l'ombre..._\u00e0_Bercy_(tour)|1|2|P17": [
+   "5",
+   "4",
+   "5",
+   "4",
+   "5"
+  ],
+  "Avant_que_l'ombre..._\u00e0_Bercy_(tour)|3|1|P131": [
+   "1e",
+   "1e",
+   "1e",
+   "1e",
+   "1e"
+  ],
+  "BAFTA_Award_for_Best_Direction|2|1|P57": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Balaji_Motion_Pictures|2|1|P2754": [
+   "1d",
+   "1d",
+   "1d",
+   "1d",
+   "1d"
+  ],
+  "Balaji_Motion_Pictures|2|3|P57": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Balaji_Motion_Pictures|2|4|P161": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Balaji_Motion_Pictures|2|5|P136": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Banaskantha_(Lok_Sabha_constituency)|1|0|P585": [
+   "1d",
+   "1d",
+   "1d",
+   "1d",
+   "1d"
+  ],
+  "Banaskantha_(Lok_Sabha_constituency)|1|2|P102": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Baseball_park|0|1|P131": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Baseball_park|0|3|P1619": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Baseball_park|0|4|P3999": [
+   "5",
+   "5",
+   "3",
+   "5",
+   "3"
+  ],
+  "Baseball_park|0|5|P576": [
+   "2",
+   "2",
+   "2",
+   "2",
+   "3"
+  ],
+  "Baseball_park|2|0|P115": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Bluebird_Airways|1|0|P17": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Bluebird_Airways|2|1|P931": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Bodil_Award_for_Best_Actress_in_a_Supporting_Role|2|1|P161": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Bodil_Award_for_Best_Actress_in_a_Supporting_Role|2|3|P453": [
+   "1d",
+   "1d",
+   "1d",
+   "1d",
+   "1d"
+  ],
+  "Brava_Linhas_A\u00e9reas|1|0|P931": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Brittany_Ferries|0|1|P729": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Brittany_Ferries|0|2|P580": [
+   "1d",
+   "1d",
+   "1d",
+   "1d",
+   "1d"
+  ],
+  "Brittany_Ferries|0|3|P1093": [
+   "3",
+   "3",
+   "3",
+   "3",
+   "3"
+  ],
+  "Brittany_Ferries|0|4|P2043": [
+   "3",
+   "3",
+   "3",
+   "3",
+   "3"
+  ],
+  "Brittany_Ferries|0|5|P2261": [
+   "3",
+   "3",
+   "3",
+   "3",
+   "3"
+  ],
+  "Brittany_Ferries|0|6|P2052": [
+   "3",
+   "3",
+   "3",
+   "3",
+   "3"
+  ],
+  "Brittany_Ferries|0|8|P532": [
+   "3",
+   "2",
+   "3",
+   "3",
+   "3"
+  ],
+  "Canadian_Screen_Award_for_Best_Supporting_Actress|2|1|P161": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Charles_Ramsay_Trophy|1|2|P54": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Chennai_North_(Lok_Sabha_constituency)|1|0|P585": [
+   "1d",
+   "1d",
+   "1d",
+   "1d",
+   "1d"
+  ],
+  "Chennai_North_(Lok_Sabha_constituency)|1|2|P102": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Chennai_North_(Lok_Sabha_constituency)|3|4|P102": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Craig_Street|2|0|P577": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Craig_Street|2|1|P175": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Craig_Street|2|3|P264": [
+   "4",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Daniela_Graglia|1|0|P585": [
+   "4",
+   "4",
+   "4",
+   "4",
+   "4"
+  ],
+  "Daniela_Graglia|1|2|P276": [
+   "2",
+   "2",
+   "5",
+   "2",
+   "2"
+  ],
+  "Daniela_Graglia|4|1|P361": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "David_Crane_(programmer)|1|0|P577": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "David_Crane_(programmer)|1|3|P123": [
+   "2",
+   "2",
+   "2",
+   "2",
+   "2"
+  ],
+  "David_Crane_(programmer)|1|4|P400": [
+   "3",
+   "3",
+   "3",
+   "3",
+   "3"
+  ],
+  "Diamond_League|1|2|P276": [
+   "2",
+   "2",
+   "2",
+   "2",
+   "2"
+  ],
+  "Diamond_League|2|3|P131": [
+   "5",
+   "4",
+   "4",
+   "5",
+   "4"
+  ],
+  "Diamond_League|3|4|P17": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Dingdong_Dantes|1|0|P577": [
+   "2",
+   "2",
+   "2",
+   "2",
+   "2"
+  ],
+  "Dingdong_Dantes|1|2|P453": [
+   "1d",
+   "1d",
+   "1d",
+   "1d",
+   "1d"
+  ],
+  "Dingdong_Dantes|1|3|P449": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Districts_of_Belarus|0|1|P1448": [
+   "2",
+   "2",
+   "2",
+   "2",
+   "3"
+  ],
+  "Districts_of_Belarus|0|3|P131": [
+   "1e",
+   "1e",
+   "1e",
+   "1e",
+   "1e"
+  ],
+  "Districts_of_Belarus|4|0|P131": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Districts_of_Uzbekistan|1|2|P36": [
+   "5",
+   "3",
+   "4",
+   "5",
+   "4"
+  ],
+  "Downstage_Thrust_Tour|1|2|P17": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Downstage_Thrust_Tour|3|1|P131": [
+   "2",
+   "2",
+   "2",
+   "2",
+   "5"
+  ],
+  "European_Scout_Jamboree|1|2|P17": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Executions_during_the_Irish_Civil_War|1|0|P570": [
+   "3",
+   "3",
+   "3",
+   "3",
+   "3"
+  ],
+  "Executions_during_the_Irish_Civil_War|1|3|P20": [
+   "2",
+   "2",
+   "2",
+   "2",
+   "2"
+  ],
+  "Executions_during_the_Irish_Civil_War|3|4|P7959": [
+   "2",
+   "2",
+   "2",
+   "2",
+   "2"
+  ],
+  "Extradition|0|1|P585": [
+   "1d",
+   "1d",
+   "1d",
+   "1d",
+   "1d"
+  ],
+  "FC_Nordsj\u00e6lland_in_European_football|0|1|P3450": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Football_League_system_in_Saudi_Arabia|0|2|P115": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Football_League_system_in_Saudi_Arabia|2|1|P131": [
+   "4",
+   "4",
+   "2",
+   "4",
+   "4"
+  ],
+  "Giro_di_Lombardia|1|2|P27": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Grand_Prix_(Annecy_Film_Festival)|1|0|P585": [
+   "1d",
+   "1d",
+   "1d",
+   "1d",
+   "1d"
+  ],
+  "Grand_Prix_(Annecy_Film_Festival)|1|2|P57": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Gwendoline_Christie|1|0|P577": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Gwendoline_Christie|1|2|P453": [
+   "1d",
+   "1d",
+   "1d",
+   "1d",
+   "1d"
+  ],
+  "Gwendoline_Christie|1|3|P57": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Han\u017eekovi\u0107_Memorial|2|0|P2416": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Han\u017eekovi\u0107_Memorial|2|3|P27": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Heartland_Collegiate_Conference|0|1|P131": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Heartland_Collegiate_Conference|0|3|P571": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Heartland_Collegiate_Conference|2|0|P1268": [
+   "2",
+   "2",
+   "2",
+   "2",
+   "2"
+  ],
+  "Heartland_Collegiate_Conference|2|4|P580": [
+   "1d",
+   "1d",
+   "1d",
+   "1d",
+   "1d"
+  ],
+  "Heartland_Collegiate_Conference|2|5|P582": [
+   "1d",
+   "1d",
+   "1d",
+   "1d",
+   "1d"
+  ],
+  "Heartland_Collegiate_Conference|2|6|P463": [
+   "1e",
+   "1e",
+   "1e",
+   "1e",
+   "1e"
+  ],
+  "Heritage_Hunter_Tour|1|2|P17": [
+   "4",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Heritage_Hunter_Tour|3|1|P131": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "ICC_Player_Rankings|1|2|P54": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "ICC_Player_Rankings|3|4|P54": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "ISSF_World_Shooting_Championships|1|2|P27": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Isabella_I_of_Castile|1|0|P577": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Isabella_I_of_Castile|1|2|P57": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Isabella_I_of_Castile|1|3|P161": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "J.League_designated_special_players|0|1|P69": [
+   "3",
+   "3",
+   "3",
+   "3",
+   "5"
+  ],
+  "J.League_designated_special_players|0|2|P54": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "James_Horner|1|0|P577": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "James_Horner|1|2|P57": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "James_Horner|1|3|P272": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Josef_Odlo\u017eil_Memorial|2|0|P2416": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Josef_Odlo\u017eil_Memorial|2|3|P27": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Julio_Macat|1|0|P577": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Julio_Macat|1|2|P57": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Kumar_Gaurav|1|0|P577": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Kumar_Gaurav|1|2|P453": [
+   "1d",
+   "1d",
+   "1d",
+   "1d",
+   "1d"
+  ],
+  "Kumar_Gaurav|1|3|P161": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Li_Yi'nan|1|2|P17": [
+   "2",
+   "3",
+   "3",
+   "2",
+   "2"
+  ],
+  "List_of_2009_albums?ref=1.1_2|2|0|P577": [
+   "1e",
+   "1e",
+   "1e",
+   "1e",
+   "1e"
+  ],
+  "List_of_2009_albums?ref=1.1_2|2|1|P175": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "List_of_2009_albums?ref=1.1_2|2|3|P136": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "List_of_2009_albums?ref=1.1_2|2|4|P264": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "List_of_2009_albums?ref=1.1_2|2|5|P162": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "List_of_2009_albums?ref=1.3_2|2|0|P577": [
+   "1e",
+   "1e",
+   "1e",
+   "1e",
+   "1e"
+  ],
+  "List_of_2009_albums?ref=1.3_2|2|1|P175": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "List_of_2009_albums?ref=1.3_2|2|3|P136": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "List_of_2009_albums?ref=1.3_2|2|4|P264": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "List_of_2009_albums?ref=1.3_2|2|5|P162": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "List_of_2009_albums?ref=2.1_2|2|0|P577": [
+   "1e",
+   "1e",
+   "1e",
+   "1e",
+   "1e"
+  ],
+  "List_of_2009_albums?ref=2.1_2|2|1|P175": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "List_of_2009_albums?ref=2.1_2|2|3|P136": [
+   "4",
+   "5",
+   "5",
+   "4",
+   "5"
+  ],
+  "List_of_2009_albums?ref=2.1_2|2|4|P264": [
+   "4",
+   "5",
+   "4",
+   "5",
+   "5"
+  ],
+  "List_of_2009_albums?ref=2.1_2|2|5|P162": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "List_of_2009_albums?ref=4.3_2|2|0|P577": [
+   "1e",
+   "1e",
+   "1e",
+   "1e",
+   "1e"
+  ],
+  "List_of_2009_albums?ref=4.3_2|2|1|P175": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "List_of_2009_albums?ref=4.3_2|2|3|P136": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "List_of_2009_albums?ref=4.3_2|2|4|P264": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "List_of_2009_albums?ref=4.3_2|2|5|P162": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "List_of_A.S._Roma_players_(25\u201399_appearances)|0|1|P54": [
+   "2",
+   "2",
+   "2",
+   "2",
+   "2"
+  ],
+  "List_of_A.S._Roma_players_(25\u201399_appearances)|0|2|P413": [
+   "1e",
+   "1e",
+   "1e",
+   "1e",
+   "1e"
+  ],
+  "List_of_BMW_concept_vehicles|1|0|P571": [
+   "3",
+   "3",
+   "3",
+   "3",
+   "3"
+  ],
+  "List_of_BMW_concept_vehicles|1|2|P287": [
+   "1e",
+   "1e",
+   "1e",
+   "1e",
+   "1e"
+  ],
+  "List_of_BMW_concept_vehicles|1|3|P18": [
+   "1e",
+   "1e",
+   "1e",
+   "1e",
+   "1e"
+  ],
+  "List_of_Brigade_of_Guards_recipients_of_the_Victoria_Cross|0|3|P607": [
+   "3",
+   "3",
+   "3",
+   "3",
+   "3"
+  ],
+  "List_of_Brigade_of_Guards_recipients_of_the_Victoria_Cross|4|2|P585": [
+   "2",
+   "2",
+   "2",
+   "2",
+   "2"
+  ],
+  "List_of_Brigade_of_Guards_recipients_of_the_Victoria_Cross|4|3|P361": [
+   "2",
+   "2",
+   "3",
+   "5",
+   "3"
+  ],
+  "List_of_Delaware_Fightin'_Blue_Hens_in_the_NFL_Draft|4|0|P585": [
+   "1d",
+   "1d",
+   "1d",
+   "1d",
+   "1d"
+  ],
+  "List_of_Delaware_Fightin'_Blue_Hens_in_the_NFL_Draft|4|2|P1836": [
+   "1d",
+   "1d",
+   "1d",
+   "1d",
+   "1d"
+  ],
+  "List_of_Delaware_Fightin'_Blue_Hens_in_the_NFL_Draft|4|5|P413": [
+   "1e",
+   "1e",
+   "1e",
+   "1e",
+   "1e"
+  ],
+  "List_of_Delaware_Fightin'_Blue_Hens_in_the_NFL_Draft|4|6|P647": [
+   "1d",
+   "1d",
+   "1d",
+   "1d",
+   "1d"
+  ],
+  "List_of_Hong_Kong_films_of_2008|0|1|P57": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "List_of_Hong_Kong_films_of_2008|0|2|P161": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "List_of_Hong_Kong_films_of_2008|0|3|P136": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "List_of_Latin_translations_of_modern_literature|0|3|P655": [
+   "1b",
+   "1b",
+   "1b",
+   "1b",
+   "1b"
+  ],
+  "List_of_Latin_translations_of_modern_literature|0|4|P123": [
+   "1b",
+   "1b",
+   "1b",
+   "1b",
+   "1b"
+  ],
+  "List_of_Latin_translations_of_modern_literature|0|5|P577": [
+   "1b",
+   "1b",
+   "1b",
+   "1b",
+   "1b"
+  ],
+  "List_of_Latin_translations_of_modern_literature|1|0|P747": [
+   "1e",
+   "1e",
+   "1e",
+   "1e",
+   "1e"
+  ],
+  "List_of_Latin_translations_of_modern_literature|1|2|P50": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "List_of_Ravn_Alaska_destinations|4|0|P931": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "List_of_Ravn_Alaska_destinations|4|2|P238": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "List_of_Ravn_Alaska_destinations|4|3|P239": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "List_of_SR_Bra\u0219ov_managers|0|1|P3450": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "List_of_The_Closer_characters|0|1|P175": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "List_of_The_Closer_characters|0|2|P106": [
+   "1e",
+   "1e",
+   "1e",
+   "1e",
+   "1e"
+  ],
+  "List_of_Top_25_albums_for_1977_in_Australia|1|2|P175": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "List_of_UFA_films|0|1|P577": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "List_of_UFA_films|0|2|P57": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "List_of_UFA_films|0|3|P272": [
+   "3",
+   "3",
+   "3",
+   "3",
+   "3"
+  ],
+  "List_of_Zamalek_SC_players|0|1|P27": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "List_of_Zamalek_SC_players|0|2|P413": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "List_of_aircraft_carriers|0|1|P137": [
+   "2",
+   "4",
+   "2",
+   "4",
+   "4"
+  ],
+  "List_of_aircraft_carriers|0|2|P879": [
+   "3",
+   "3",
+   "3",
+   "2",
+   "3"
+  ],
+  "List_of_aircraft_carriers|0|3|P289": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "2"
+  ],
+  "List_of_aircraft_carriers|0|4|P289": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "3"
+  ],
+  "List_of_best-selling_albums_in_Spain|3|1|P577": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "List_of_best-selling_albums_in_Spain|3|2|P175": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "List_of_cities_in_Minnesota|1|2|P1082": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "List_of_cities_in_Minnesota|1|3|P1082": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "List_of_cities_in_Minnesota|1|5|P131": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "List_of_closed_railway_stations_in_Norfolk|0|1|P276": [
+   "2",
+   "2",
+   "2",
+   "2",
+   "2"
+  ],
+  "List_of_closed_railway_stations_in_Norfolk|0|2|P1619": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "List_of_closed_railway_stations_in_Norfolk|0|3|P3999": [
+   "3",
+   "3",
+   "3",
+   "3",
+   "2"
+  ],
+  "List_of_closed_railway_stations_in_Norfolk|0|4|P137": [
+   "2",
+   "3",
+   "2",
+   "3",
+   "3"
+  ],
+  "List_of_companies_of_Lithuania|0|3|P159": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "List_of_companies_of_Lithuania|0|4|P571": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "List_of_current_presidents_of_legislatures|1|0|P17": [
+   "4",
+   "4",
+   "4",
+   "4",
+   "4"
+  ],
+  "List_of_current_presidents_of_legislatures|2|1|P2389": [
+   "2",
+   "2",
+   "2",
+   "2",
+   "2"
+  ],
+  "List_of_current_presidents_of_legislatures|3|2|P39": [
+   "2",
+   "3",
+   "2",
+   "2",
+   "2"
+  ],
+  "List_of_current_presidents_of_legislatures|3|4|P580": [
+   "1d",
+   "1d",
+   "1d",
+   "1d",
+   "1d"
+  ],
+  "List_of_international_five_wicket_hauls_at_Sharjah_Cricket_Stadium|1|3|P54": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "List_of_international_five_wicket_hauls_at_Sharjah_Cricket_Stadium|10|4|P54": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "List_of_monarchs_of_Prussia|0|5|P53": [
+   "3",
+   "3",
+   "3",
+   "3",
+   "3"
+  ],
+  "List_of_museums_in_Essex|0|2|P276": [
+   "2",
+   "2",
+   "2",
+   "2",
+   "2"
+  ],
+  "List_of_museums_in_Essex|2|3|P131": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "List_of_museums_in_Macau|0|2|P1619": [
+   "2",
+   "2",
+   "2",
+   "2",
+   "2"
+  ],
+  "List_of_museums_in_Macau|0|3|P131": [
+   "5",
+   "5",
+   "5",
+   "3",
+   "5"
+  ],
+  "List_of_number-one_Billboard_Latin_Pop_Albums_from_the_2010s|1|0|P175": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "List_of_places_in_Alabama:_D\u2013H|0|2|P131": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "List_of_places_in_Alabama:_D\u2013H|0|3|P281": [
+   "5",
+   "5",
+   "5",
+   "3",
+   "3"
+  ],
+  "List_of_places_in_Alabama:_D\u2013H|0|4|P281": [
+   "1e",
+   "1e",
+   "1e",
+   "1e",
+   "1e"
+  ],
+  "List_of_places_in_Pennsylvania:_M|0|2|P131": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "List_of_places_in_Pennsylvania:_M|0|3|P281": [
+   "5",
+   "5",
+   "5",
+   "2",
+   "2"
+  ],
+  "List_of_places_in_Pennsylvania:_M|0|4|P281": [
+   "1e",
+   "1e",
+   "1e",
+   "1e",
+   "1e"
+  ],
+  "List_of_restaurant_chains_in_the_United_States|0|1|P740": [
+   "2",
+   "2",
+   "2",
+   "2",
+   "2"
+  ],
+  "List_of_restaurant_chains_in_the_United_States|0|2|P571": [
+   "5",
+   "5",
+   "5",
+   "3",
+   "5"
+  ],
+  "List_of_restaurant_chains_in_the_United_States|0|3|P159": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "List_of_schools_in_Illawarra_and_the_South_East_(New_South_Wales)|0|1|P276": [
+   "5",
+   "5",
+   "3",
+   "5",
+   "3"
+  ],
+  "List_of_schools_in_Illawarra_and_the_South_East_(New_South_Wales)|0|3|P571": [
+   "5",
+   "3",
+   "5",
+   "3",
+   "3"
+  ],
+  "List_of_schools_in_Illawarra_and_the_South_East_(New_South_Wales)|0|4|P856": [
+   "1e",
+   "1e",
+   "1e",
+   "1e",
+   "1e"
+  ],
+  "List_of_schools_in_Illawarra_and_the_South_East_(New_South_Wales)|1|2|P131": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "List_of_television_stations_in_Utah|4|1|P1408": [
+   "2",
+   "2",
+   "2",
+   "2",
+   "2"
+  ],
+  "List_of_television_stations_in_Utah|4|5|P1416": [
+   "2",
+   "2",
+   "2",
+   "2",
+   "2"
+  ],
+  "List_of_women's_Twenty20_International_cricket_grounds|1|2|P276": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "List_of_women's_Twenty20_International_cricket_grounds|2|3|P17": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Live:_With_Teeth_Tour|1|2|P17": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Live:_With_Teeth_Tour|3|1|P276": [
+   "5",
+   "5",
+   "2",
+   "5",
+   "5"
+  ],
+  "Local_government_areas_of_Scotland_(1973\u20131996)|1|0|P131": [
+   "4",
+   "4",
+   "4",
+   "5",
+   "4"
+  ],
+  "Local_government_areas_of_Scotland_(1973\u20131996)|1|3|P1082": [
+   "4",
+   "4",
+   "4",
+   "5",
+   "5"
+  ],
+  "Local_government_areas_of_Scotland_(1973\u20131996)|2|1|P276": [
+   "2",
+   "2",
+   "2",
+   "2",
+   "2"
+  ],
+  "Major_professional_sports_teams_of_the_United_States_and_Canada|0|1|P115": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Major_professional_sports_teams_of_the_United_States_and_Canada|0|4|P118": [
+   "1e",
+   "1e",
+   "1e",
+   "1e",
+   "1e"
+  ],
+  "Major_professional_sports_teams_of_the_United_States_and_Canada|0|5|P571": [
+   "5",
+   "3",
+   "3",
+   "3",
+   "3"
+  ],
+  "Major_professional_sports_teams_of_the_United_States_and_Canada|1|2|P131": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Major_professional_sports_teams_of_the_United_States_and_Canada|2|3|P131": [
+   "3",
+   "3",
+   "3",
+   "3",
+   "3"
+  ],
+  "Matt_Hyde_(British_producer)|1|0|P175": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Matt_Hyde_(British_producer)|1|3|P264": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Med-View_Airline|0|1|P17": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Med-View_Airline|4|0|P931": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Med-View_Airline|4|2|P238": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Med-View_Airline|4|3|P239": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Miss_Ecuador_2015|1|3|P2048": [
+   "1d",
+   "1d",
+   "1d",
+   "1d",
+   "1d"
+  ],
+  "Miss_Ecuador_2015|1|4|P2048": [
+   "1d",
+   "1d",
+   "1d",
+   "1d",
+   "1d"
+  ],
+  "Miss_Ecuador_2015|1|5|P19": [
+   "5",
+   "3",
+   "3",
+   "4",
+   "3"
+  ],
+  "Miss_Ecuador_2015|5|0|P131": [
+   "3",
+   "3",
+   "5",
+   "3",
+   "3"
+  ],
+  "Miss_Heritage_2014|3|0|P17": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Miss_Nepal_2004|1|3|P2048": [
+   "1d",
+   "1d",
+   "1d",
+   "1d",
+   "1d"
+  ],
+  "Miss_Nepal_2004|4|5|P131": [
+   "4",
+   "5",
+   "5",
+   "5",
+   "3"
+  ],
+  "Miss_Universe_2010|1|3|P2048": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Miss_Universe_2010|1|4|P19": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Miss_Universe_2010|4|0|P17": [
+   "5",
+   "5",
+   "5",
+   "4",
+   "5"
+  ],
+  "Mister_World_1998|1|3|P2048": [
+   "1d",
+   "1d",
+   "1d",
+   "1d",
+   "1d"
+  ],
+  "Mister_World_1998|1|4|P19": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Mister_World_1998|4|0|P17": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Mitchell_Leisen|1|0|P577": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Mitchell_Leisen|1|2|P272": [
+   "5",
+   "2",
+   "2",
+   "2",
+   "5"
+  ],
+  "Mitchell_Leisen|1|3|P161": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Monumentour|1|2|P17": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Monumentour|3|1|P276": [
+   "5",
+   "2",
+   "2",
+   "5",
+   "2"
+  ],
+  "My_Queen|0|1|P17": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "NBC_Olympic_broadcasts|0|1|P276": [
+   "5",
+   "5",
+   "5",
+   "2",
+   "2"
+  ],
+  "Nalanda_(Lok_Sabha_constituency)|1|0|P585": [
+   "1d",
+   "1d",
+   "1d",
+   "1d",
+   "1d"
+  ],
+  "Nalanda_(Lok_Sabha_constituency)|1|2|P102": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Narayani_Shastri|1|0|P577": [
+   "1e",
+   "1e",
+   "1e",
+   "1e",
+   "1e"
+  ],
+  "Narayani_Shastri|1|2|P453": [
+   "1d",
+   "1d",
+   "1d",
+   "1d",
+   "1d"
+  ],
+  "Narayani_Shastri|1|3|P449": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Nawada_(Lok_Sabha_constituency)|1|0|P585": [
+   "1d",
+   "1d",
+   "1d",
+   "1d",
+   "1d"
+  ],
+  "Nawada_(Lok_Sabha_constituency)|1|2|P102": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Never_Say_Die!_Tour_2010|1|2|P17": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Never_Say_Die!_Tour_2010|3|1|P276": [
+   "2",
+   "2",
+   "2",
+   "2",
+   "2"
+  ],
+  "Nick_Chou|1|2|P17": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Nick_Chou|3|1|P131": [
+   "1b",
+   "1b",
+   "1b",
+   "1b",
+   "1b"
+  ],
+  "Nikki_Sixx|1|0|P577": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Nikki_Sixx|1|2|P175": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Nikki_Sixx|1|3|P264": [
+   "3",
+   "3",
+   "4",
+   "3",
+   "5"
+  ],
+  "Old_Boys|0|2|P3876": [
+   "2",
+   "2",
+   "2",
+   "2",
+   "2"
+  ],
+  "Old_Boys|0|4|P276": [
+   "3",
+   "3",
+   "3",
+   "3",
+   "3"
+  ],
+  "Ongole_(Lok_Sabha_constituency)|1|0|P585": [
+   "1d",
+   "1d",
+   "1d",
+   "1d",
+   "1d"
+  ],
+  "Ongole_(Lok_Sabha_constituency)|1|2|P102": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Palani_(Lok_Sabha_constituency)|2|3|P102": [
+   "5",
+   "5",
+   "5",
+   "2",
+   "5"
+  ],
+  "Paul_Giamatti|1|0|P577": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Paul_Giamatti|1|2|P453": [
+   "1d",
+   "1d",
+   "1d",
+   "1d",
+   "1d"
+  ],
+  "Paul_Giamatti|1|3|P57": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Philippine_Broadcasting_Service|1|4|P131": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Poodle_Hat_Tour|1|2|P17": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Poodle_Hat_Tour|3|1|P276": [
+   "2",
+   "2",
+   "2",
+   "2",
+   "2"
+  ],
+  "Prefontaine_Classic|2|0|P2416": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Prefontaine_Classic|2|3|P27": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Premier_Badminton_League|1|0|P27": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Premier_Badminton_League|1|2|P3618": [
+   "1d",
+   "1d",
+   "1d",
+   "1d",
+   "1d"
+  ],
+  "Public_sector_undertakings_in_Kerala|1|2|P159": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Public_sector_undertakings_in_Kerala|1|3|P452": [
+   "3",
+   "3",
+   "3",
+   "3",
+   "3"
+  ],
+  "Punjabi_Virsa_2018|1|2|P17": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Punjabi_Virsa_2018|3|1|P131": [
+   "3",
+   "3",
+   "5",
+   "5",
+   "5"
+  ],
+  "Raipur_(Lok_Sabha_constituency)|1|0|P585": [
+   "1d",
+   "1d",
+   "1d",
+   "1d",
+   "1d"
+  ],
+  "Raipur_(Lok_Sabha_constituency)|1|2|P102": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Research_reactor|0|3|P276": [
+   "3",
+   "3",
+   "3",
+   "3",
+   "5"
+  ],
+  "Research_reactor|0|5|P729": [
+   "5",
+   "3",
+   "3",
+   "2",
+   "5"
+  ],
+  "Research_reactor|0|6|P730": [
+   "3",
+   "3",
+   "3",
+   "3",
+   "3"
+  ],
+  "Research_reactor|0|7|P576": [
+   "1e",
+   "1e",
+   "1e",
+   "1e",
+   "1e"
+  ],
+  "Research_reactor|2|1|P17": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Research_reactor|3|2|P131": [
+   "3",
+   "3",
+   "3",
+   "3",
+   "3"
+  ],
+  "SBS_Drama_Awards|2|1|P161": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Saharanpur_(Lok_Sabha_constituency)|1|0|P585": [
+   "1d",
+   "1d",
+   "1d",
+   "1d",
+   "1d"
+  ],
+  "Saharanpur_(Lok_Sabha_constituency)|1|2|P102": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Saiju_Kurup|2|1|P577": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Saiju_Kurup|2|3|P453": [
+   "1d",
+   "1d",
+   "1d",
+   "1d",
+   "1d"
+  ],
+  "Saiju_Kurup|2|4|P57": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "SalamAir|1|0|P17": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "SalamAir|2|1|P931": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Satya_Hegde|1|0|P577": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Satya_Hegde|1|2|P57": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Septuagint_manuscripts|1|2|P585": [
+   "1d",
+   "1d",
+   "1d",
+   "1d",
+   "1d"
+  ],
+  "Septuagint_manuscripts|1|4|P195": [
+   "3",
+   "3",
+   "3",
+   "3",
+   "3"
+  ],
+  "Septuagint_manuscripts|4|5|P131": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Septuagint_manuscripts|5|6|P17": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Seven_Network_Olympic_broadcasts|0|1|P276": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Shital_Thakkar|1|2|P453": [
+   "1d",
+   "1d",
+   "1d",
+   "1d",
+   "1d"
+  ],
+  "Shital_Thakkar|1|3|P449": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Skyscraper_fire|0|1|P2048": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Skyscraper_fire|0|2|P131": [
+   "2",
+   "5",
+   "2",
+   "5",
+   "4"
+  ],
+  "Skyscraper_fire|2|3|P17": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Stabilimento_Tecnico_Triestino|0|2|P289": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "2"
+  ],
+  "Stabilimento_Tecnico_Triestino|0|4|P1093": [
+   "1d",
+   "1d",
+   "1d",
+   "1d",
+   "1d"
+  ],
+  "Subdivisions_of_the_Polish_People's_Republic|1|2|P36": [
+   "5",
+   "3",
+   "5",
+   "5",
+   "5"
+  ],
+  "Subdivisions_of_the_Polish_People's_Republic|1|3|P2046": [
+   "3",
+   "3",
+   "3",
+   "3",
+   "3"
+  ],
+  "Subdivisions_of_the_Polish_People's_Republic|1|4|P1082": [
+   "1e",
+   "1e",
+   "1e",
+   "1e",
+   "1e"
+  ],
+  "Swimming_at_the_2002_Commonwealth_Games_\u2013_Women's_50_metres_butterfly|3|4|P27": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Taken_Out|1|0|P495": [
+   "4",
+   "5",
+   "4",
+   "4",
+   "4"
+  ],
+  "Taken_Out|1|2|P449": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Taken_Out|1|3|P577": [
+   "2",
+   "2",
+   "2",
+   "2",
+   "2"
+  ],
+  "Taken_Out|1|4|P371": [
+   "3",
+   "3",
+   "3",
+   "3",
+   "3"
+  ],
+  "Tanks_of_Iraq|0|1|P495": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Tara_Air|1|0|P931": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "The_8123_Tour|1|2|P17": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "The_8123_Tour|3|1|P131": [
+   "1b",
+   "1b",
+   "1b",
+   "1b",
+   "1b"
+  ],
+  "The_American_Short_Story|1|2|P50": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "The_Declaration_Tour|1|2|P17": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "The_Declaration_Tour|3|1|P131": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "The_Onyx_Hotel_Tour|1|2|P17": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "The_Onyx_Hotel_Tour|3|1|P276": [
+   "5",
+   "2",
+   "5",
+   "5",
+   "2"
+  ],
+  "The_Rolling_Stones_American_Tour_1966|1|2|P17": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "The_Rolling_Stones_American_Tour_1966|3|1|P276": [
+   "2",
+   "2",
+   "2",
+   "2",
+   "2"
+  ],
+  "Toronto_Film_Critics_Association_Award_for_Best_Actress|1|0|P585": [
+   "1d",
+   "1d",
+   "1d",
+   "1d",
+   "1d"
+  ],
+  "Toronto_Film_Critics_Association_Award_for_Best_Actress|1|2|P1686": [
+   "1d",
+   "1d",
+   "1d",
+   "1d",
+   "1d"
+  ],
+  "Toronto_Film_Critics_Association_Award_for_Best_Actress|1|3|P453": [
+   "1d",
+   "1d",
+   "1d",
+   "1d",
+   "1d"
+  ],
+  "Treasure_Box_(T-ara_album)|1|2|P17": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Treasure_Box_(T-ara_album)|3|1|P131": [
+   "1e",
+   "1e",
+   "1e",
+   "1e",
+   "1e"
+  ],
+  "Tree:_Live_Tour_2014|1|2|P17": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Tree:_Live_Tour_2014|3|1|P131": [
+   "3",
+   "3",
+   "3",
+   "3",
+   "3"
+  ],
+  "Tree:_Live_Tour_2014|3|4|P1110": [
+   "1d",
+   "1d",
+   "1d",
+   "1d",
+   "1d"
+  ],
+  "Tri-County_Conference_(Northern_Indiana)|0|1|P131": [
+   "5",
+   "5",
+   "5",
+   "3",
+   "3"
+  ],
+  "Tri-County_Conference_(Northern_Indiana)|0|2|P822": [
+   "1d",
+   "1d",
+   "1d",
+   "1d",
+   "1d"
+  ],
+  "Tri-County_Conference_(Northern_Indiana)|0|5|P580": [
+   "1d",
+   "1d",
+   "1d",
+   "1d",
+   "1d"
+  ],
+  "Tri-County_Conference_(Northern_Indiana)|0|6|P463": [
+   "1d",
+   "1d",
+   "1d",
+   "1d",
+   "1d"
+  ],
+  "Tri-County_Conference_(Northern_Indiana)|0|7|P582": [
+   "1d",
+   "1d",
+   "1d",
+   "1d",
+   "1d"
+  ],
+  "Tri-County_Conference_(Northern_Indiana)|0|8|P463": [
+   "1d",
+   "1d",
+   "1d",
+   "1d",
+   "1d"
+  ],
+  "Tri-County_Conference_(Northern_Indiana)|1|4|P131": [
+   "5",
+   "5",
+   "5",
+   "3",
+   "5"
+  ],
+  "USA_Today_All-USA_high_school_football_team|0|1|P413": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "USA_Today_All-USA_high_school_football_team|0|2|P69": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "USA_Today_All-USA_high_school_football_team|0|4|P54": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "USA_Today_All-USA_high_school_football_team|2|3|P131": [
+   "5",
+   "4",
+   "4",
+   "4",
+   "4"
+  ],
+  "Vadodara_(Lok_Sabha_constituency)|1|0|P585": [
+   "1d",
+   "1d",
+   "1d",
+   "1d",
+   "1d"
+  ],
+  "Vadodara_(Lok_Sabha_constituency)|1|2|P102": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Vedha_(music_director)|1|0|P577": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Vedha_(music_director)|1|2|P364": [
+   "3",
+   "3",
+   "3",
+   "3",
+   "3"
+  ],
+  "Vedha_(music_director)|1|3|P57": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Vedha_(music_director)|1|4|P272": [
+   "5",
+   "2",
+   "2",
+   "2",
+   "5"
+  ],
+  "Walter_Payton_Award|1|0|P585": [
+   "1d",
+   "1d",
+   "1d",
+   "1d",
+   "1d"
+  ],
+  "Walter_Payton_Award|1|2|P69": [
+   "2",
+   "2",
+   "2",
+   "2",
+   "2"
+  ],
+  "Walter_Payton_Award|1|3|P413": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Wayraper\u00fa|1|0|P931": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "West_Air_(China)|1|0|P131": [
+   "2",
+   "2",
+   "2",
+   "2",
+   "2"
+  ],
+  "West_Air_(China)|4|1|P931": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "West_Air_(China)|4|2|P238": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "West_Air_(China)|4|3|P239": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Ynna_Asistio|1|2|P453": [
+   "1d",
+   "1d",
+   "1d",
+   "1d",
+   "1d"
+  ],
+  "Ynna_Asistio|1|3|P449": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Yo_soy_Betty,_la_fea|2|0|P495": [
+   "5",
+   "4",
+   "4",
+   "4",
+   "4"
+  ],
+  "Yo_soy_Betty,_la_fea|2|1|P407": [
+   "2",
+   "2",
+   "2",
+   "2",
+   "2"
+  ],
+  "Yo_soy_Betty,_la_fea|2|3|P449": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Yo_soy_Betty,_la_fea|2|4|P161": [
+   "3",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Yo_soy_Betty,_la_fea|2|5|P580": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Yo_soy_Betty,_la_fea|2|6|P582": [
+   "3",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Young_Artist_Award_for_Best_Leading_Young_Actress_in_a_Feature_Film|2|1|P161": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Young_Artist_Award_for_Best_Leading_Young_Actress_in_a_Feature_Film|2|3|P750": [
+   "2",
+   "2",
+   "2",
+   "2",
+   "2"
+  ],
+  "Y\u016b_Aoi|1|0|P577": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ],
+  "Y\u016b_Aoi|1|2|P453": [
+   "1d",
+   "1d",
+   "1d",
+   "1d",
+   "1d"
+  ],
+  "Y\u016b_Aoi|1|3|P57": [
+   "5",
+   "5",
+   "5",
+   "5",
+   "5"
+  ]
+ }
+}

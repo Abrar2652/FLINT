@@ -1,0 +1,543 @@
+{
+ "250wt": {
+  "loader_collapsed": {
+   "tables_with_cpa": 250,
+   "gold_edges": 591,
+   "multi_subject_tables": 65,
+   "tables_with_multi_parent_object": 1,
+   "multi_parent_objects": 1,
+   "tables_with_cycle": 0,
+   "cycle_lengths": {},
+   "tables_with_parallel_properties": 0,
+   "parallel_pairs": 0,
+   "representable_by_arborescence": 590,
+   "representable_by_one_parent": 590,
+   "arborescence_ceiling": 0.9983079526226735,
+   "one_parent_ceiling": 0.9983079526226735
+  },
+  "raw_first_semantic_model": {
+   "tables_with_cpa": 250,
+   "gold_edges": 591,
+   "multi_subject_tables": 65,
+   "tables_with_multi_parent_object": 1,
+   "multi_parent_objects": 1,
+   "tables_with_cycle": 0,
+   "cycle_lengths": {},
+   "tables_with_parallel_properties": 0,
+   "parallel_pairs": 0,
+   "representable_by_arborescence": 590,
+   "representable_by_one_parent": 590,
+   "arborescence_ceiling": 0.9983079526226735,
+   "one_parent_ceiling": 0.9983079526226735
+  },
+  "tables": 250,
+  "tables_with_cpa_gold": 250,
+  "tables_with_several_semantic_models": 44,
+  "edges_lost_by_collapsing_parallel_properties": 0,
+  "subject_column_count": {
+   "1": 185,
+   "2": 60,
+   "3": 5
+  }
+ },
+ "hardtables": {
+  "tables_with_cpa": 3889,
+  "gold_edges": 6063,
+  "multi_subject_tables": 0,
+  "tables_with_multi_parent_object": 0,
+  "multi_parent_objects": 0,
+  "tables_with_cycle": 0,
+  "cycle_lengths": {},
+  "tables_with_parallel_properties": 0,
+  "parallel_pairs": 0,
+  "representable_by_arborescence": 6063,
+  "representable_by_one_parent": 6063,
+  "arborescence_ceiling": 1.0,
+  "one_parent_ceiling": 1.0,
+  "subject_column_count": {
+   "1": 3889
+  }
+ },
+ "wikidatatables": {
+  "tables_with_cpa": 10089,
+  "gold_edges": 15123,
+  "multi_subject_tables": 0,
+  "tables_with_multi_parent_object": 0,
+  "multi_parent_objects": 0,
+  "tables_with_cycle": 0,
+  "cycle_lengths": {},
+  "tables_with_parallel_properties": 0,
+  "parallel_pairs": 0,
+  "representable_by_arborescence": 15123,
+  "representable_by_one_parent": 15123,
+  "arborescence_ceiling": 1.0,
+  "one_parent_ceiling": 1.0,
+  "subject_column_count": {
+   "1": 10089
+  }
+ },
+ "stratified": {
+  "p1_main": {
+   "D0@shared | subjects = 1 subject": {
+    "tables": 185,
+    "gold": 389,
+    "micro_f1": 0.6637093957161124,
+    "tp": 1126,
+    "fp": 322,
+    "fn": 819
+   },
+   "D0@shared | subjects = 2+ subjects": {
+    "tables": 65,
+    "gold": 202,
+    "micro_f1": 0.5436874190239573,
+    "tp": 491,
+    "fp": 305,
+    "fn": 519
+   },
+   "D0@shared | violation = no violation": {
+    "tables": 249,
+    "gold": 588,
+    "micro_f1": 0.623931352730081,
+    "tp": 1617,
+    "fp": 626,
+    "fn": 1323
+   },
+   "D0@shared | violation = violation": {
+    "tables": 1,
+    "gold": 3,
+    "micro_f1": 0.0,
+    "tp": 0,
+    "fp": 1,
+    "fn": 15
+   },
+   "D0@shared | width = width 6-9": {
+    "tables": 94,
+    "gold": 268,
+    "micro_f1": 0.5687533319339253,
+    "tp": 647,
+    "fp": 288,
+    "fn": 693
+   },
+   "D0@shared | width = width <= 5": {
+    "tables": 142,
+    "gold": 297,
+    "micro_f1": 0.6671383517148203,
+    "tp": 900,
+    "fp": 313,
+    "fn": 585
+   },
+   "D0@shared | width = width >= 10": {
+    "tables": 14,
+    "gold": 26,
+    "micro_f1": 0.6197628458498023,
+    "tp": 70,
+    "fp": 26,
+    "fn": 60
+   },
+   "D1@shared | subjects = 1 subject": {
+    "tables": 185,
+    "gold": 389,
+    "micro_f1": 0.6779574732454065,
+    "tp": 1118,
+    "fp": 235,
+    "fn": 827
+   },
+   "D1@shared | subjects = 2+ subjects": {
+    "tables": 65,
+    "gold": 202,
+    "micro_f1": 0.5734248833408457,
+    "tp": 478,
+    "fp": 179,
+    "fn": 532
+   },
+   "D1@shared | violation = no violation": {
+    "tables": 249,
+    "gold": 588,
+    "micro_f1": 0.6449363303699667,
+    "tp": 1596,
+    "fp": 413,
+    "fn": 1344
+   },
+   "D1@shared | violation = violation": {
+    "tables": 1,
+    "gold": 3,
+    "micro_f1": 0.0,
+    "tp": 0,
+    "fp": 1,
+    "fn": 15
+   },
+   "D1@shared | width = width 6-9": {
+    "tables": 94,
+    "gold": 268,
+    "micro_f1": 0.6044499290952412,
+    "tp": 642,
+    "fp": 142,
+    "fn": 698
+   },
+   "D1@shared | width = width <= 5": {
+    "tables": 142,
+    "gold": 297,
+    "micro_f1": 0.6739893736511468,
+    "tp": 885,
+    "fp": 256,
+    "fn": 600
+   },
+   "D1@shared | width = width >= 10": {
+    "tables": 14,
+    "gold": 26,
+    "micro_f1": 0.6418604651162791,
+    "tp": 69,
+    "fp": 16,
+    "fn": 61
+   },
+   "D2@shared | subjects = 1 subject": {
+    "tables": 185,
+    "gold": 389,
+    "micro_f1": 0.6779785966378299,
+    "tp": 1116,
+    "fp": 231,
+    "fn": 829
+   },
+   "D2@shared | subjects = 2+ subjects": {
+    "tables": 65,
+    "gold": 202,
+    "micro_f1": 0.5839335660307983,
+    "tp": 478,
+    "fp": 149,
+    "fn": 532
+   },
+   "D2@shared | violation = no violation": {
+    "tables": 249,
+    "gold": 588,
+    "micro_f1": 0.6488503438245605,
+    "tp": 1594,
+    "fp": 379,
+    "fn": 1346
+   },
+   "D2@shared | violation = violation": {
+    "tables": 1,
+    "gold": 3,
+    "micro_f1": 0.0,
+    "tp": 0,
+    "fp": 1,
+    "fn": 15
+   },
+   "D2@shared | width = width 6-9": {
+    "tables": 94,
+    "gold": 268,
+    "micro_f1": 0.6067377026621166,
+    "tp": 642,
+    "fp": 134,
+    "fn": 698
+   },
+   "D2@shared | width = width <= 5": {
+    "tables": 142,
+    "gold": 297,
+    "micro_f1": 0.6797301296168297,
+    "tp": 883,
+    "fp": 230,
+    "fn": 602
+   },
+   "D2@shared | width = width >= 10": {
+    "tables": 14,
+    "gold": 26,
+    "micro_f1": 0.6418604651162791,
+    "tp": 69,
+    "fp": 16,
+    "fn": 61
+   },
+   "D2@own | subjects = 1 subject": {
+    "tables": 185,
+    "gold": 389,
+    "micro_f1": 0.6783721288218207,
+    "tp": 1156,
+    "fp": 307,
+    "fn": 789
+   },
+   "D2@own | subjects = 2+ subjects": {
+    "tables": 65,
+    "gold": 202,
+    "micro_f1": 0.5988227389684695,
+    "tp": 512,
+    "fp": 188,
+    "fn": 498
+   },
+   "D2@own | violation = no violation": {
+    "tables": 249,
+    "gold": 588,
+    "micro_f1": 0.6542138675614089,
+    "tp": 1668,
+    "fp": 491,
+    "fn": 1272
+   },
+   "D2@own | violation = violation": {
+    "tables": 1,
+    "gold": 3,
+    "micro_f1": 0.0,
+    "tp": 0,
+    "fp": 4,
+    "fn": 15
+   },
+   "D2@own | width = width 6-9": {
+    "tables": 94,
+    "gold": 268,
+    "micro_f1": 0.6186031677071057,
+    "tp": 684,
+    "fp": 187,
+    "fn": 656
+   },
+   "D2@own | width = width <= 5": {
+    "tables": 142,
+    "gold": 297,
+    "micro_f1": 0.6793580702919007,
+    "tp": 910,
+    "fp": 284,
+    "fn": 575
+   },
+   "D2@own | width = width >= 10": {
+    "tables": 14,
+    "gold": 26,
+    "micro_f1": 0.6499237270665842,
+    "tp": 74,
+    "fp": 24,
+    "fn": 56
+   }
+  },
+  "gold_main": {
+   "D0@shared | subjects = 1 subject": {
+    "tables": 185,
+    "gold": 389,
+    "micro_f1": 0.7005777496328293,
+    "tp": 1212,
+    "fp": 303,
+    "fn": 733
+   },
+   "D0@shared | subjects = 2+ subjects": {
+    "tables": 65,
+    "gold": 202,
+    "micro_f1": 0.5835289848817923,
+    "tp": 540,
+    "fp": 301,
+    "fn": 470
+   },
+   "D0@shared | violation = no violation": {
+    "tables": 249,
+    "gold": 588,
+    "micro_f1": 0.6621734646322031,
+    "tp": 1752,
+    "fp": 600,
+    "fn": 1188
+   },
+   "D0@shared | violation = violation": {
+    "tables": 1,
+    "gold": 3,
+    "micro_f1": 0.0,
+    "tp": 0,
+    "fp": 4,
+    "fn": 15
+   },
+   "D0@shared | width = width 6-9": {
+    "tables": 94,
+    "gold": 268,
+    "micro_f1": 0.6495232463607892,
+    "tp": 764,
+    "fp": 248,
+    "fn": 576
+   },
+   "D0@shared | width = width <= 5": {
+    "tables": 142,
+    "gold": 297,
+    "micro_f1": 0.666526375684143,
+    "tp": 901,
+    "fp": 318,
+    "fn": 584
+   },
+   "D0@shared | width = width >= 10": {
+    "tables": 14,
+    "gold": 26,
+    "micro_f1": 0.6839739721975746,
+    "tp": 87,
+    "fp": 38,
+    "fn": 43
+   },
+   "D1@shared | subjects = 1 subject": {
+    "tables": 185,
+    "gold": 389,
+    "micro_f1": 0.7123505650119192,
+    "tp": 1199,
+    "fp": 222,
+    "fn": 746
+   },
+   "D1@shared | subjects = 2+ subjects": {
+    "tables": 65,
+    "gold": 202,
+    "micro_f1": 0.6058702136448597,
+    "tp": 515,
+    "fp": 175,
+    "fn": 495
+   },
+   "D1@shared | violation = no violation": {
+    "tables": 249,
+    "gold": 588,
+    "micro_f1": 0.6791891935417422,
+    "tp": 1714,
+    "fp": 393,
+    "fn": 1226
+   },
+   "D1@shared | violation = violation": {
+    "tables": 1,
+    "gold": 3,
+    "micro_f1": 0.0,
+    "tp": 0,
+    "fp": 4,
+    "fn": 15
+   },
+   "D1@shared | width = width 6-9": {
+    "tables": 94,
+    "gold": 268,
+    "micro_f1": 0.6736719096155307,
+    "tp": 749,
+    "fp": 134,
+    "fn": 591
+   },
+   "D1@shared | width = width <= 5": {
+    "tables": 142,
+    "gold": 297,
+    "micro_f1": 0.6751670508043214,
+    "tp": 880,
+    "fp": 242,
+    "fn": 605
+   },
+   "D1@shared | width = width >= 10": {
+    "tables": 14,
+    "gold": 26,
+    "micro_f1": 0.720158803576935,
+    "tp": 85,
+    "fp": 21,
+    "fn": 45
+   },
+   "D2@shared | subjects = 1 subject": {
+    "tables": 185,
+    "gold": 389,
+    "micro_f1": 0.7120082180098065,
+    "tp": 1197,
+    "fp": 220,
+    "fn": 748
+   },
+   "D2@shared | subjects = 2+ subjects": {
+    "tables": 65,
+    "gold": 202,
+    "micro_f1": 0.6107186902880912,
+    "tp": 513,
+    "fp": 157,
+    "fn": 497
+   },
+   "D2@shared | violation = no violation": {
+    "tables": 249,
+    "gold": 588,
+    "micro_f1": 0.6808428278062505,
+    "tp": 1710,
+    "fp": 373,
+    "fn": 1230
+   },
+   "D2@shared | violation = violation": {
+    "tables": 1,
+    "gold": 3,
+    "micro_f1": 0.0,
+    "tp": 0,
+    "fp": 4,
+    "fn": 15
+   },
+   "D2@shared | width = width 6-9": {
+    "tables": 94,
+    "gold": 268,
+    "micro_f1": 0.6739721800577833,
+    "tp": 749,
+    "fp": 133,
+    "fn": 591
+   },
+   "D2@shared | width = width <= 5": {
+    "tables": 142,
+    "gold": 297,
+    "micro_f1": 0.6780784284218713,
+    "tp": 876,
+    "fp": 223,
+    "fn": 609
+   },
+   "D2@shared | width = width >= 10": {
+    "tables": 14,
+    "gold": 26,
+    "micro_f1": 0.720158803576935,
+    "tp": 85,
+    "fp": 21,
+    "fn": 45
+   },
+   "D2@own | subjects = 1 subject": {
+    "tables": 185,
+    "gold": 389,
+    "micro_f1": 0.7187991493789111,
+    "tp": 1250,
+    "fp": 283,
+    "fn": 695
+   },
+   "D2@own | subjects = 2+ subjects": {
+    "tables": 65,
+    "gold": 202,
+    "micro_f1": 0.624608819639164,
+    "tp": 550,
+    "fp": 201,
+    "fn": 460
+   },
+   "D2@own | violation = no violation": {
+    "tables": 249,
+    "gold": 588,
+    "micro_f1": 0.6895383107743634,
+    "tp": 1799,
+    "fp": 479,
+    "fn": 1141
+   },
+   "D2@own | violation = violation": {
+    "tables": 1,
+    "gold": 3,
+    "micro_f1": 0.08,
+    "tp": 1,
+    "fp": 5,
+    "fn": 14
+   },
+   "D2@own | width = width 6-9": {
+    "tables": 94,
+    "gold": 268,
+    "micro_f1": 0.691122879424089,
+    "tp": 800,
+    "fp": 175,
+    "fn": 540
+   },
+   "D2@own | width = width <= 5": {
+    "tables": 142,
+    "gold": 297,
+    "micro_f1": 0.6803414708345126,
+    "tp": 913,
+    "fp": 286,
+    "fn": 572
+   },
+   "D2@own | width = width >= 10": {
+    "tables": 14,
+    "gold": 26,
+    "micro_f1": 0.725,
+    "tp": 87,
+    "fp": 23,
+    "fn": 43
+   }
+  }
+ },
+ "250wt_violating_tables": {
+  "List_of_Brigade_of_Guards_recipients_of_the_Victoria_Cross": {
+   "subjects": [
+    0,
+    4
+   ],
+   "multi_parent_objects": 1,
+   "cycles": []
+  }
+ }
+}

@@ -1,0 +1,9 @@
+run,condition,decoder,P,R,micro_f1,micro_f1_sd,mean_table_f1,tp,fp,fn,seeds,candidate_recall,top1_acc_reachable,mrr_reachable,supplied_pair_f1
+p1_snapshot_june_records,"annotation-warmed policy, June 2026 records",D2@own,0.7831,0.5679,0.6583,0.0031,0.6788,1678,465,1277,5,0.7107,0.9186,0.9543,0.7231
+p1_snapshot_june_records,"annotation-warmed policy, June 2026 records",D0@own,0.7246,0.5442,0.6214,0.0067,0.6457,1608,612,1347,5,0.7107,0.9186,0.9543,0.7231
+p1_snapshot_warm_policy_2026,"annotation-warmed policy, December 2026 records",D2@own,0.7793,0.5662,0.6558,0.0061,0.6793,1673,474,1282,5,0.7107,0.921,0.9556,0.725
+p1_snapshot_warm_policy_2026,"annotation-warmed policy, December 2026 records",D0@own,0.7252,0.5587,0.6311,0.0083,0.6616,1651,626,1304,5,0.7107,0.921,0.9556,0.725
+p1_snapshot_fresh_2026,"prediction-derived policy, December 2026 records only",D2@own,0.7713,0.5645,0.6518,0.0065,0.6723,1668,495,1287,5,0.7208,0.8958,0.9414,0.7093
+p1_snapshot_fresh_2026,"prediction-derived policy, December 2026 records only",D0@own,0.7208,0.5472,0.622,0.0069,0.6515,1617,627,1338,5,0.7208,0.8958,0.9414,0.7093
+p1_main,"prediction-derived policy, December records (June where refetch absent)",D2@own,0.7713,0.5645,0.6518,0.0065,0.6723,1668,495,1287,5,0.7208,0.8958,0.9414,0.7093
+p1_main,"prediction-derived policy, December records (June where refetch absent)",D0@own,0.7208,0.5472,0.622,0.0069,0.6515,1617,627,1338,5,0.7208,0.8958,0.9414,0.7093

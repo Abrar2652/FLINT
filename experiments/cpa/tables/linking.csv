@@ -1,0 +1,21 @@
+measure,count,denominator,share
+top-1 outcome: gold_below_first,6035,27629,0.2184
+top-1 outcome: correct,15556,27629,0.563
+top-1 outcome: gold_absent,2001,27629,0.0724
+top-1 outcome: empty_result,1105,27629,0.04
+top-1 outcome: column_not_selected,2932,27629,0.1061
+recall@1 (all gold cells),,27629,0.563
+recall@5 (all gold cells),,27629,0.698
+recall@10 (all gold cells),,27629,0.7379
+recall@1 (cells with a non-empty list),,23592,0.6594
+recall@5 (cells with a non-empty list),,23592,0.8175
+recall@10 (cells with a non-empty list),,23592,0.8642
+mean stored list length,,,24.7668
+distinct mentions,15121,,
+predicted links on cells without a gold link,7565,31157,
+prediction_cache: distinct predicted IDs with a record,15153,15155,0.9999
+prediction_cache: linked cells with a record,31155,31157,0.9999
+annotation_warmed_cache: distinct predicted IDs with a record,9251,15155,0.6104
+annotation_warmed_cache: linked cells with a record,20455,31157,0.6565
+original P1 links: distinct IDs without a record,6776,16056,0.422
+original P1 links: linked cells without a record,12854,33112,0.3882

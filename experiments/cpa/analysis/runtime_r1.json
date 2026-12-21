@@ -1,0 +1,48 @@
+{
+ "config": {
+  "entities": "pred",
+  "generator": "enriched",
+  "cache": "prediction"
+ },
+ "timings_s": {
+  "imports": 0.409,
+  "load_tables": 2.156,
+  "open_knowledge_cache": 7.581,
+  "load_links": 0.048,
+  "candidate_generation": 49.814,
+  "encoder_load": 1.848,
+  "features_and_encoding": 7.98,
+  "fit_one_outer_fold": 1.176,
+  "calibration_inner_refits_one_outer_fold": 12.256,
+  "inference_test_fold": 0.078,
+  "decoding_D2_test_fold": 0.021,
+  "per_table_online_latency_s": {
+   "median": 0.18079737998778,
+   "min": 0.06847994693089277,
+   "max": 0.9607674159342423,
+   "n_tables": 20
+  },
+  "total_elapsed": 87.911
+ },
+ "n_tables": 250,
+ "n_pairs": 2010,
+ "n_candidate_rows": 19772,
+ "test_tables": 50,
+ "test_predictions_D2": 84,
+ "tables_per_second_test_inference": 505.050505050505,
+ "fitted_ensemble_bytes": 1149660,
+ "peak_rss_mb": 909.33203125,
+ "record_cache_bytes": 30365112,
+ "record_cache_files": 15671,
+ "cpu": "x86_64",
+ "logical_cpus": 40,
+ "omp_num_threads": "4",
+ "python": "3.12.3",
+ "gpu_used": false,
+ "network_calls": 0,
+ "load_average_at_end": [
+  6.74169921875,
+  9.04345703125,
+  14.55712890625
+ ]
+}

@@ -1,0 +1,202 @@
+{
+ "n_tables": 3664,
+ "n_gold": 15863,
+ "rows_total": 68931,
+ "rows_with_usable_subject_id": 59904,
+ "gold_entities": 14292,
+ "gold_entities_with_record": 14269,
+ "gold_subject_columns": {
+  "0": 15863
+ },
+ "gold_object_columns_with_2plus_parents": 0,
+ "generators": {
+  "enriched": {
+   "target_pairs": 15863,
+   "target_pairs_with_candidates": 15543,
+   "candidate_recall": 0.9571959906701129,
+   "reachable": 15184,
+   "ledger": {
+    "in_candidates": 15184,
+    "1e_statement_present_no_match": 421,
+    "1d_no_statement_with_property": 258
+   },
+   "per_seed": [
+    {
+     "seed": 0,
+     "argmax_acc_on_reachable": 0.744072708113804,
+     "top1_over_all_gold": 0.7122234129735864
+    },
+    {
+     "seed": 1,
+     "argmax_acc_on_reachable": 0.7360379346680717,
+     "top1_over_all_gold": 0.7045325600453887
+    },
+    {
+     "seed": 2,
+     "argmax_acc_on_reachable": 0.7358403582718651,
+     "top1_over_all_gold": 0.7043434407110887
+    },
+    {
+     "seed": 3,
+     "argmax_acc_on_reachable": 0.7550052687038988,
+     "top1_over_all_gold": 0.7226880161381832
+    },
+    {
+     "seed": 4,
+     "argmax_acc_on_reachable": 0.7355769230769231,
+     "top1_over_all_gold": 0.7040912815986887
+    }
+   ],
+   "argmax_acc_on_reachable_mean": 0.7413066385669126,
+   "top1_over_all_gold_mean": 0.709575742293387,
+   "support_counting_acc_on_reachable": 0.8575474183350895,
+   "diagnostic_seed0": {
+    "as reported": {
+     "gold property not in 250WT gold": {
+      "correct": 8280,
+      "n": 11750,
+      "acc": 0.7046808510638298
+     },
+     "all": {
+      "correct": 11298,
+      "n": 15184,
+      "acc": 0.744072708113804
+     },
+     "gold property in 250WT gold": {
+      "correct": 3018,
+      "n": 3434,
+      "acc": 0.8788584740827023
+     }
+    },
+    "prior feature constant": {
+     "gold property not in 250WT gold": {
+      "correct": 9698,
+      "n": 11750,
+      "acc": 0.8253617021276596
+     },
+     "all": {
+      "correct": 12774,
+      "n": 15184,
+      "acc": 0.8412802950474183
+     },
+     "gold property in 250WT gold": {
+      "correct": 3076,
+      "n": 3434,
+      "acc": 0.8957483983692487
+     }
+    },
+    "statement-support counting only": {
+     "gold property not in 250WT gold": {
+      "correct": 9926,
+      "n": 11750,
+      "acc": 0.8447659574468085
+     },
+     "all": {
+      "correct": 13021,
+      "n": 15184,
+      "acc": 0.8575474183350895
+     },
+     "gold property in 250WT gold": {
+      "correct": 3095,
+      "n": 3434,
+      "acc": 0.9012813046010484
+     }
+    }
+   }
+  },
+  "recovery": {
+   "target_pairs": 15863,
+   "target_pairs_with_candidates": 15543,
+   "candidate_recall": 0.9571959906701129,
+   "reachable": 15184,
+   "ledger": {
+    "in_candidates": 15184,
+    "1e_statement_present_no_match": 421,
+    "1d_no_statement_with_property": 258
+   },
+   "per_seed": [
+    {
+     "seed": 0,
+     "argmax_acc_on_reachable": 0.7524367755532139,
+     "top1_over_all_gold": 0.7202294647922839
+    },
+    {
+     "seed": 1,
+     "argmax_acc_on_reachable": 0.7590885142255005,
+     "top1_over_all_gold": 0.726596482380382
+    },
+    {
+     "seed": 2,
+     "argmax_acc_on_reachable": 0.744072708113804,
+     "top1_over_all_gold": 0.7122234129735864
+    },
+    {
+     "seed": 3,
+     "argmax_acc_on_reachable": 0.7557297154899895,
+     "top1_over_all_gold": 0.723381453697283
+    },
+    {
+     "seed": 4,
+     "argmax_acc_on_reachable": 0.7546759747102213,
+     "top1_over_all_gold": 0.7223728172476833
+    }
+   ],
+   "argmax_acc_on_reachable_mean": 0.7532007376185458,
+   "top1_over_all_gold_mean": 0.7209607262182438,
+   "support_counting_acc_on_reachable": 0.8575474183350895,
+   "diagnostic_seed0": {
+    "as reported": {
+     "gold property not in 250WT gold": {
+      "correct": 8418,
+      "n": 11750,
+      "acc": 0.7164255319148937
+     },
+     "all": {
+      "correct": 11425,
+      "n": 15184,
+      "acc": 0.7524367755532139
+     },
+     "gold property in 250WT gold": {
+      "correct": 3007,
+      "n": 3434,
+      "acc": 0.8756552125800815
+     }
+    },
+    "prior feature constant": {
+     "gold property not in 250WT gold": {
+      "correct": 9808,
+      "n": 11750,
+      "acc": 0.8347234042553191
+     },
+     "all": {
+      "correct": 12882,
+      "n": 15184,
+      "acc": 0.8483930453108536
+     },
+     "gold property in 250WT gold": {
+      "correct": 3074,
+      "n": 3434,
+      "acc": 0.895165987186954
+     }
+    },
+    "statement-support counting only": {
+     "gold property not in 250WT gold": {
+      "correct": 9926,
+      "n": 11750,
+      "acc": 0.8447659574468085
+     },
+     "all": {
+      "correct": 13021,
+      "n": 15184,
+      "acc": 0.8575474183350895
+     },
+     "gold property in 250WT gold": {
+      "correct": 3095,
+      "n": 3434,
+      "acc": 0.9012813046010484
+     }
+    }
+   }
+  }
+ }
+}

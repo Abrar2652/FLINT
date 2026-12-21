@@ -1,0 +1,63 @@
+{
+ "dataset": "hardtables",
+ "protocol": "valid_to_test",
+ "headers": "blank",
+ "generator": "enriched",
+ "tables": 3889,
+ "valid_tables": 200,
+ "test_tables": 3689,
+ "targets_total": 6063,
+ "target_pairs_with_candidates": 6033,
+ "gold_reachable": 5958,
+ "gold_entities": 17396,
+ "gold_entities_with_record": 17381,
+ "by_seed": [
+  {
+   "seed": 0,
+   "targets": 5744,
+   "predicted": 5716,
+   "tp": 5513,
+   "P": 0.9644856543037089,
+   "R": 0.9597841225626741,
+   "f1": 0.962129144851658
+  },
+  {
+   "seed": 1,
+   "targets": 5744,
+   "predicted": 5716,
+   "tp": 5513,
+   "P": 0.9644856543037089,
+   "R": 0.9597841225626741,
+   "f1": 0.962129144851658
+  },
+  {
+   "seed": 2,
+   "targets": 5744,
+   "predicted": 5716,
+   "tp": 5513,
+   "P": 0.9644856543037089,
+   "R": 0.9597841225626741,
+   "f1": 0.962129144851658
+  },
+  {
+   "seed": 3,
+   "targets": 5744,
+   "predicted": 5716,
+   "tp": 5513,
+   "P": 0.9644856543037089,
+   "R": 0.9597841225626741,
+   "f1": 0.962129144851658
+  },
+  {
+   "seed": 4,
+   "targets": 5744,
+   "predicted": 5716,
+   "tp": 5513,
+   "P": 0.9644856543037089,
+   "R": 0.9597841225626741,
+   "f1": 0.962129144851658
+  }
+ ],
+ "f1_mean": 0.962129144851658,
+ "f1_sd": 0.0
+}

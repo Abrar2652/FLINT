@@ -1,0 +1,290 @@
+{
+ "hardtables_cv_blank_enriched": {
+  "gold": "Valid+Test",
+  "seeds": [
+   {
+    "submission": "submission_s0.csv",
+    "official_f1": 0.9732991650822519,
+    "official_precision": 0.9757997679429803,
+    "official_recall": 0.9708113456464382
+   },
+   {
+    "submission": "submission_s1.csv",
+    "official_f1": 0.9732991650822519,
+    "official_precision": 0.9757997679429803,
+    "official_recall": 0.9708113456464382
+   },
+   {
+    "submission": "submission_s2.csv",
+    "official_f1": 0.9744564768124329,
+    "official_precision": 0.9769600530416045,
+    "official_recall": 0.9719656992084433
+   },
+   {
+    "submission": "submission_s3.csv",
+    "official_f1": 0.9734644953294205,
+    "official_precision": 0.9759655229570694,
+    "official_recall": 0.970976253298153
+   },
+   {
+    "submission": "submission_s4.csv",
+    "official_f1": 0.9741258163180955,
+    "official_precision": 0.9766285430134262,
+    "official_recall": 0.9716358839050133
+   }
+  ],
+  "official_f1_mean": 0.9737290237248905
+ },
+ "hardtables_cv_verbatim_enriched": {
+  "gold": "Valid+Test",
+  "seeds": [
+   {
+    "submission": "submission_s0.csv",
+    "official_f1": 0.9736298255765893,
+    "official_precision": 0.9761312779711586,
+    "official_recall": 0.9711411609498681
+   },
+   {
+    "submission": "submission_s1.csv",
+    "official_f1": 0.9734644953294205,
+    "official_precision": 0.9759655229570694,
+    "official_recall": 0.970976253298153
+   },
+   {
+    "submission": "submission_s2.csv",
+    "official_f1": 0.9746218070596016,
+    "official_precision": 0.9771258080556937,
+    "official_recall": 0.9721306068601583
+   },
+   {
+    "submission": "submission_s3.csv",
+    "official_f1": 0.9746218070596016,
+    "official_precision": 0.9771258080556937,
+    "official_recall": 0.9721306068601583
+   },
+   {
+    "submission": "submission_s4.csv",
+    "official_f1": 0.9736298255765893,
+    "official_precision": 0.9761312779711586,
+    "official_recall": 0.9711411609498681
+   }
+  ],
+  "official_f1_mean": 0.9739935521203604
+ },
+ "hardtables_valid_to_test_blank_enriched": {
+  "gold": "Test",
+  "seeds": [
+   {
+    "submission": "submission_s0.csv",
+    "official_f1": 0.9620451967542101,
+    "official_precision": 0.9644856543037089,
+    "official_recall": 0.9596170583115756
+   },
+   {
+    "submission": "submission_s1.csv",
+    "official_f1": 0.9620451967542101,
+    "official_precision": 0.9644856543037089,
+    "official_recall": 0.9596170583115756
+   },
+   {
+    "submission": "submission_s2.csv",
+    "official_f1": 0.9620451967542101,
+    "official_precision": 0.9644856543037089,
+    "official_recall": 0.9596170583115756
+   },
+   {
+    "submission": "submission_s3.csv",
+    "official_f1": 0.9620451967542101,
+    "official_precision": 0.9644856543037089,
+    "official_recall": 0.9596170583115756
+   },
+   {
+    "submission": "submission_s4.csv",
+    "official_f1": 0.9620451967542101,
+    "official_precision": 0.9644856543037089,
+    "official_recall": 0.9596170583115756
+   }
+  ],
+  "official_f1_mean": 0.9620451967542101
+ },
+ "hardtables_valid_to_test_verbatim_enriched": {
+  "gold": "Test",
+  "seeds": [
+   {
+    "submission": "submission_s0.csv",
+    "official_f1": 0.9615216822266819,
+    "official_precision": 0.9639608117564731,
+    "official_recall": 0.9590948651000872
+   },
+   {
+    "submission": "submission_s1.csv",
+    "official_f1": 0.9615216822266819,
+    "official_precision": 0.9639608117564731,
+    "official_recall": 0.9590948651000872
+   },
+   {
+    "submission": "submission_s2.csv",
+    "official_f1": 0.9615216822266819,
+    "official_precision": 0.9639608117564731,
+    "official_recall": 0.9590948651000872
+   },
+   {
+    "submission": "submission_s3.csv",
+    "official_f1": 0.9615216822266819,
+    "official_precision": 0.9639608117564731,
+    "official_recall": 0.9590948651000872
+   },
+   {
+    "submission": "submission_s4.csv",
+    "official_f1": 0.9615216822266819,
+    "official_precision": 0.9639608117564731,
+    "official_recall": 0.9590948651000872
+   }
+  ],
+  "official_f1_mean": 0.9615216822266819
+ },
+ "wikidatatables_cv_blank_enriched": {
+  "gold": "Valid+Test",
+  "seeds": [
+   {
+    "submission": "submission_s0.csv",
+    "official_f1": 0.9799986710080404,
+    "official_precision": 0.9848414023372287,
+    "official_recall": 0.9752033326720888
+   },
+   {
+    "submission": "submission_s1.csv",
+    "official_f1": 0.9795999734201607,
+    "official_precision": 0.984440734557596,
+    "official_recall": 0.9748065859948422
+   },
+   {
+    "submission": "submission_s2.csv",
+    "official_f1": 0.9792012758322812,
+    "official_precision": 0.9840400667779633,
+    "official_recall": 0.9744098393175957
+   },
+   {
+    "submission": "submission_s3.csv",
+    "official_f1": 0.9794670742242009,
+    "official_precision": 0.9843071786310518,
+    "official_recall": 0.9746743371024266
+   },
+   {
+    "submission": "submission_s4.csv",
+    "official_f1": 0.98039736859592,
+    "official_precision": 0.9852420701168615,
+    "official_recall": 0.9756000793493353
+   }
+  ],
+  "official_f1_mean": 0.9797328726161206
+ },
+ "wikidatatables_cv_verbatim_enriched": {
+  "gold": "Valid+Test",
+  "seeds": [
+   {
+    "submission": "submission_s0.csv",
+    "official_f1": 0.9810618645757193,
+    "official_precision": 0.9859098497495826,
+    "official_recall": 0.9762613238114131
+   },
+   {
+    "submission": "submission_s1.csv",
+    "official_f1": 0.9797993222141006,
+    "official_precision": 0.9846410684474124,
+    "official_recall": 0.9750049593334655
+   },
+   {
+    "submission": "submission_s2.csv",
+    "official_f1": 0.9799986710080404,
+    "official_precision": 0.9848414023372287,
+    "official_recall": 0.9752033326720888
+   },
+   {
+    "submission": "submission_s3.csv",
+    "official_f1": 0.9807960661837996,
+    "official_precision": 0.9856427378964941,
+    "official_recall": 0.975996826026582
+   },
+   {
+    "submission": "submission_s4.csv",
+    "official_f1": 0.9809289653797595,
+    "official_precision": 0.9857762938230384,
+    "official_recall": 0.9761290749189976
+   }
+  ],
+  "official_f1_mean": 0.9805169778722839
+ },
+ "wikidatatables_valid_to_test_blank_enriched": {
+  "gold": "Test",
+  "seeds": [
+   {
+    "submission": "submission_s0.csv",
+    "official_f1": 0.9689384695834059,
+    "official_precision": 0.9737247757847534,
+    "official_recall": 0.9641989870256018
+   },
+   {
+    "submission": "submission_s1.csv",
+    "official_f1": 0.9689384695834059,
+    "official_precision": 0.9737247757847534,
+    "official_recall": 0.9641989870256018
+   },
+   {
+    "submission": "submission_s2.csv",
+    "official_f1": 0.9689384695834059,
+    "official_precision": 0.9737247757847534,
+    "official_recall": 0.9641989870256018
+   },
+   {
+    "submission": "submission_s3.csv",
+    "official_f1": 0.9689384695834059,
+    "official_precision": 0.9737247757847534,
+    "official_recall": 0.9641989870256018
+   },
+   {
+    "submission": "submission_s4.csv",
+    "official_f1": 0.9689384695834059,
+    "official_precision": 0.9737247757847534,
+    "official_recall": 0.9641989870256018
+   }
+  ],
+  "official_f1_mean": 0.9689384695834059
+ },
+ "wikidatatables_valid_to_test_verbatim_enriched": {
+  "gold": "Test",
+  "seeds": [
+   {
+    "submission": "submission_s0.csv",
+    "official_f1": 0.9707512637266864,
+    "official_precision": 0.9755465246636771,
+    "official_recall": 0.9660029140359399
+   },
+   {
+    "submission": "submission_s1.csv",
+    "official_f1": 0.9707512637266864,
+    "official_precision": 0.9755465246636771,
+    "official_recall": 0.9660029140359399
+   },
+   {
+    "submission": "submission_s2.csv",
+    "official_f1": 0.9707512637266864,
+    "official_precision": 0.9755465246636771,
+    "official_recall": 0.9660029140359399
+   },
+   {
+    "submission": "submission_s3.csv",
+    "official_f1": 0.9707512637266864,
+    "official_precision": 0.9755465246636771,
+    "official_recall": 0.9660029140359399
+   },
+   {
+    "submission": "submission_s4.csv",
+    "official_f1": 0.9707512637266864,
+    "official_precision": 0.9755465246636771,
+    "official_recall": 0.9660029140359399
+   }
+  ],
+  "official_f1_mean": 0.9707512637266864
+ }
+}

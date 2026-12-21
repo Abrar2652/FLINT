@@ -1,0 +1,63 @@
+{
+ "dataset": "wikidatatables",
+ "protocol": "valid_to_test",
+ "headers": "blank",
+ "generator": "enriched",
+ "tables": 10089,
+ "valid_tables": 485,
+ "test_tables": 9604,
+ "targets_total": 15123,
+ "target_pairs_with_candidates": 14975,
+ "gold_reachable": 14918,
+ "gold_entities": 47177,
+ "gold_entities_with_record": 47164,
+ "by_seed": [
+  {
+   "seed": 0,
+   "targets": 14413,
+   "predicted": 14272,
+   "tp": 13897,
+   "P": 0.9737247757847534,
+   "R": 0.9641989870256019,
+   "f1": 0.9689384695834059
+  },
+  {
+   "seed": 1,
+   "targets": 14413,
+   "predicted": 14272,
+   "tp": 13897,
+   "P": 0.9737247757847534,
+   "R": 0.9641989870256019,
+   "f1": 0.9689384695834059
+  },
+  {
+   "seed": 2,
+   "targets": 14413,
+   "predicted": 14272,
+   "tp": 13897,
+   "P": 0.9737247757847534,
+   "R": 0.9641989870256019,
+   "f1": 0.9689384695834059
+  },
+  {
+   "seed": 3,
+   "targets": 14413,
+   "predicted": 14272,
+   "tp": 13897,
+   "P": 0.9737247757847534,
+   "R": 0.9641989870256019,
+   "f1": 0.9689384695834059
+  },
+  {
+   "seed": 4,
+   "targets": 14413,
+   "predicted": 14272,
+   "tp": 13897,
+   "P": 0.9737247757847534,
+   "R": 0.9641989870256019,
+   "f1": 0.9689384695834059
+  }
+ ],
+ "f1_mean": 0.9689384695834059,
+ "f1_sd": 0.0
+}

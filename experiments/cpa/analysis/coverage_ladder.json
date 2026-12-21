@@ -1,0 +1,282 @@
+{
+ "gold, first 200 rows": {
+  "G0": {
+   "pairs": 1770,
+   "candidates": 13461,
+   "gold_in_candidates": 441,
+   "coverage": 0.7461928934010152,
+   "non_gold_candidates": 13020
+  },
+  "G1": {
+   "pairs": 1871,
+   "candidates": 14701,
+   "gold_in_candidates": 463,
+   "coverage": 0.7834179357021996,
+   "non_gold_candidates": 14238,
+   "gold_lost_vs_previous_stage": 0,
+   "gold_added_vs_previous_stage": 22
+  },
+  "G2": {
+   "pairs": 1884,
+   "candidates": 14938,
+   "gold_in_candidates": 479,
+   "coverage": 0.8104906937394247,
+   "non_gold_candidates": 14459,
+   "gold_lost_vs_previous_stage": 0,
+   "gold_added_vs_previous_stage": 16
+  },
+  "G3": {
+   "pairs": 1927,
+   "candidates": 15076,
+   "gold_in_candidates": 484,
+   "coverage": 0.8189509306260575,
+   "non_gold_candidates": 14592,
+   "gold_lost_vs_previous_stage": 0,
+   "gold_added_vs_previous_stage": 5
+  },
+  "G4": {
+   "pairs": 1928,
+   "candidates": 15083,
+   "gold_in_candidates": 484,
+   "coverage": 0.8189509306260575,
+   "non_gold_candidates": 14599,
+   "gold_lost_vs_previous_stage": 0,
+   "gold_added_vs_previous_stage": 0
+  },
+  "presence_bound": {
+   "gold_with_statement": 517,
+   "share": 0.8747884940778342
+  },
+  "recovery-label": {
+   "pairs": 1843,
+   "candidates": 13918,
+   "gold_in_candidates": 463,
+   "coverage": 0.7834179357021996,
+   "non_gold_candidates": 13455
+  },
+  "recovery-qualifier": {
+   "pairs": 1915,
+   "candidates": 14846,
+   "gold_in_candidates": 468,
+   "coverage": 0.7918781725888325,
+   "non_gold_candidates": 14378
+  },
+  "recovery-rich_literal": {
+   "pairs": 1885,
+   "candidates": 14945,
+   "gold_in_candidates": 479,
+   "coverage": 0.8104906937394247,
+   "non_gold_candidates": 14466
+  }
+ },
+ "gold, all rows": {
+  "G0": {
+   "pairs": 1780,
+   "candidates": 13603,
+   "gold_in_candidates": 441,
+   "coverage": 0.7461928934010152,
+   "non_gold_candidates": 13162
+  },
+  "G1": {
+   "pairs": 1878,
+   "candidates": 14884,
+   "gold_in_candidates": 463,
+   "coverage": 0.7834179357021996,
+   "non_gold_candidates": 14421,
+   "gold_lost_vs_previous_stage": 0,
+   "gold_added_vs_previous_stage": 22
+  },
+  "G2": {
+   "pairs": 1891,
+   "candidates": 15127,
+   "gold_in_candidates": 479,
+   "coverage": 0.8104906937394247,
+   "non_gold_candidates": 14648,
+   "gold_lost_vs_previous_stage": 0,
+   "gold_added_vs_previous_stage": 16
+  },
+  "G3": {
+   "pairs": 1933,
+   "candidates": 15270,
+   "gold_in_candidates": 484,
+   "coverage": 0.8189509306260575,
+   "non_gold_candidates": 14786,
+   "gold_lost_vs_previous_stage": 0,
+   "gold_added_vs_previous_stage": 5
+  },
+  "G4": {
+   "pairs": 1934,
+   "candidates": 15277,
+   "gold_in_candidates": 484,
+   "coverage": 0.8189509306260575,
+   "non_gold_candidates": 14793,
+   "gold_lost_vs_previous_stage": 0,
+   "gold_added_vs_previous_stage": 0
+  },
+  "presence_bound": {
+   "gold_with_statement": 517,
+   "share": 0.8747884940778342
+  },
+  "recovery-label": {
+   "pairs": 1852,
+   "candidates": 14074,
+   "gold_in_candidates": 463,
+   "coverage": 0.7834179357021996,
+   "non_gold_candidates": 13611
+  },
+  "recovery-qualifier": {
+   "pairs": 1921,
+   "candidates": 15034,
+   "gold_in_candidates": 468,
+   "coverage": 0.7918781725888325,
+   "non_gold_candidates": 14566
+  },
+  "recovery-rich_literal": {
+   "pairs": 1892,
+   "candidates": 15134,
+   "gold_in_candidates": 479,
+   "coverage": 0.8104906937394247,
+   "non_gold_candidates": 14655
+  }
+ },
+ "pred, first 200 rows": {
+  "G0": {
+   "pairs": 1905,
+   "candidates": 16987,
+   "gold_in_candidates": 392,
+   "coverage": 0.6632825719120136,
+   "non_gold_candidates": 16595
+  },
+  "G1": {
+   "pairs": 2003,
+   "candidates": 19216,
+   "gold_in_candidates": 426,
+   "coverage": 0.7208121827411168,
+   "non_gold_candidates": 18790,
+   "gold_lost_vs_previous_stage": 0,
+   "gold_added_vs_previous_stage": 34
+  },
+  "G2": {
+   "pairs": 2013,
+   "candidates": 19450,
+   "gold_in_candidates": 439,
+   "coverage": 0.7428087986463621,
+   "non_gold_candidates": 19011,
+   "gold_lost_vs_previous_stage": 0,
+   "gold_added_vs_previous_stage": 13
+  },
+  "G3": {
+   "pairs": 2053,
+   "candidates": 19609,
+   "gold_in_candidates": 444,
+   "coverage": 0.751269035532995,
+   "non_gold_candidates": 19165,
+   "gold_lost_vs_previous_stage": 0,
+   "gold_added_vs_previous_stage": 5
+  },
+  "G4": {
+   "pairs": 2055,
+   "candidates": 19644,
+   "gold_in_candidates": 444,
+   "coverage": 0.751269035532995,
+   "non_gold_candidates": 19200,
+   "gold_lost_vs_previous_stage": 0,
+   "gold_added_vs_previous_stage": 0
+  },
+  "presence_bound": {
+   "gold_with_statement": 494,
+   "share": 0.8358714043993232
+  },
+  "recovery-label": {
+   "pairs": 1970,
+   "candidates": 17642,
+   "gold_in_candidates": 413,
+   "coverage": 0.6988155668358714,
+   "non_gold_candidates": 17229
+  },
+  "recovery-qualifier": {
+   "pairs": 2045,
+   "candidates": 19410,
+   "gold_in_candidates": 431,
+   "coverage": 0.7292724196277496,
+   "non_gold_candidates": 18979
+  },
+  "recovery-rich_literal": {
+   "pairs": 2015,
+   "candidates": 19485,
+   "gold_in_candidates": 439,
+   "coverage": 0.7428087986463621,
+   "non_gold_candidates": 19046
+  }
+ },
+ "pred, all rows": {
+  "G0": {
+   "pairs": 1913,
+   "candidates": 17446,
+   "gold_in_candidates": 393,
+   "coverage": 0.6649746192893401,
+   "non_gold_candidates": 17053
+  },
+  "G1": {
+   "pairs": 2010,
+   "candidates": 19772,
+   "gold_in_candidates": 426,
+   "coverage": 0.7208121827411168,
+   "non_gold_candidates": 19346,
+   "gold_lost_vs_previous_stage": 0,
+   "gold_added_vs_previous_stage": 33
+  },
+  "G2": {
+   "pairs": 2020,
+   "candidates": 20007,
+   "gold_in_candidates": 439,
+   "coverage": 0.7428087986463621,
+   "non_gold_candidates": 19568,
+   "gold_lost_vs_previous_stage": 0,
+   "gold_added_vs_previous_stage": 13
+  },
+  "G3": {
+   "pairs": 2061,
+   "candidates": 20172,
+   "gold_in_candidates": 444,
+   "coverage": 0.751269035532995,
+   "non_gold_candidates": 19728,
+   "gold_lost_vs_previous_stage": 0,
+   "gold_added_vs_previous_stage": 5
+  },
+  "G4": {
+   "pairs": 2063,
+   "candidates": 20210,
+   "gold_in_candidates": 444,
+   "coverage": 0.751269035532995,
+   "non_gold_candidates": 19766,
+   "gold_lost_vs_previous_stage": 0,
+   "gold_added_vs_previous_stage": 0
+  },
+  "presence_bound": {
+   "gold_with_statement": 494,
+   "share": 0.8358714043993232
+  },
+  "recovery-label": {
+   "pairs": 1978,
+   "candidates": 18118,
+   "gold_in_candidates": 414,
+   "coverage": 0.700507614213198,
+   "non_gold_candidates": 17704
+  },
+  "recovery-qualifier": {
+   "pairs": 2053,
+   "candidates": 19975,
+   "gold_in_candidates": 431,
+   "coverage": 0.7292724196277496,
+   "non_gold_candidates": 19544
+  },
+  "recovery-rich_literal": {
+   "pairs": 2022,
+   "candidates": 20045,
+   "gold_in_candidates": 439,
+   "coverage": 0.7428087986463621,
+   "non_gold_candidates": 19606
+  }
+ }
+}

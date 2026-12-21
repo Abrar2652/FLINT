@@ -1,0 +1,80 @@
+{
+ "dataset": "hardtables",
+ "entities": "gold",
+ "protocol": "valid_to_test",
+ "headers": "blank",
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "n_tables_evaluated": 3690,
+ "n_columns_evaluated": 4511,
+ "flint": [
+  {
+   "cta_micro_f1": 0.8677008757343977,
+   "cta_micro_p": 0.8677970731707317,
+   "cta_micro_r": 0.8676046996231435,
+   "cta_macro_f1": 0.78774027100271,
+   "cta_macro_p": 0.7523787624209576,
+   "cta_macro_r": 0.8618536043360434
+  },
+  {
+   "cta_micro_f1": 0.8677008757343977,
+   "cta_micro_p": 0.8677970731707317,
+   "cta_micro_r": 0.8676046996231435,
+   "cta_macro_f1": 0.78774027100271,
+   "cta_macro_p": 0.7523787624209576,
+   "cta_macro_r": 0.8618536043360434
+  },
+  {
+   "cta_micro_f1": 0.8677008757343977,
+   "cta_micro_p": 0.8677970731707317,
+   "cta_micro_r": 0.8676046996231435,
+   "cta_macro_f1": 0.78774027100271,
+   "cta_macro_p": 0.7523787624209576,
+   "cta_macro_r": 0.8618536043360434
+  },
+  {
+   "cta_micro_f1": 0.8677008757343977,
+   "cta_micro_p": 0.8677970731707317,
+   "cta_micro_r": 0.8676046996231435,
+   "cta_macro_f1": 0.78774027100271,
+   "cta_macro_p": 0.7523787624209576,
+   "cta_macro_r": 0.8618536043360434
+  },
+  {
+   "cta_micro_f1": 0.8677008757343977,
+   "cta_micro_p": 0.8677970731707317,
+   "cta_micro_r": 0.8676046996231435,
+   "cta_macro_f1": 0.78774027100271,
+   "cta_macro_p": 0.7523787624209576,
+   "cta_macro_r": 0.8618536043360434
+  }
+ ],
+ "flint_micro_f1_mean": 0.8677008757343977,
+ "flint_micro_f1_sd": 0.0,
+ "counting": {
+  "cta_micro_f1": 0.9141982573994015,
+  "cta_micro_p": 0.9142996097560976,
+  "cta_micro_r": 0.9140969275105298,
+  "cta_macro_f1": 0.8328756580203898,
+  "cta_macro_p": 0.7963938410117435,
+  "cta_macro_r": 0.9093104625112918
+ },
+ "grams_algorithm": {
+  "cta_micro_f1": 0.9185140804788826,
+  "cta_micro_p": 0.9186159113082041,
+  "cta_micro_r": 0.9184122722234538,
+  "cta_macro_f1": 0.83752980788919,
+  "cta_macro_p": 0.8008801481481482,
+  "cta_macro_r": 0.9143496151761518
+ },
+ "sign_test_vs_grams_algorithm": {
+  "wins": 303,
+  "losses": 1615,
+  "p": 0.0
+ }
+}

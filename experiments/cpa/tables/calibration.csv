@@ -1,0 +1,43 @@
+run,entities,calibration,cache,decoder,P,R,micro_f1,micro_f1_sd,mean_table_f1,tp,fp,fn,seeds,candidate_recall,top1_acc_reachable,mrr_reachable,supplied_pair_f1
+p1_warmcache_pooled,P1,"pooled slices, all-table priors",annotation-warmed,D0@own,0.7118,0.581,0.6385,0.0078,0.6761,1717,708,1238,5,0.731,0.9208,0.955,0.7367
+p1_warmcache_pooled,P1,"pooled slices, all-table priors",annotation-warmed,D1@own,0.7426,0.5858,0.6541,0.006,0.691,1731,608,1224,5,0.731,0.9208,0.955,0.7367
+p1_warmcache_pooled,P1,"pooled slices, all-table priors",annotation-warmed,D2@own,0.7568,0.5912,0.6638,0.0037,0.699,1747,562,1208,5,0.731,0.9208,0.955,0.7367
+p1_warmcache_fold,P1,"fold, inner out-of-fold",annotation-warmed,D0@own,0.714,0.5733,0.6358,0.0036,0.6737,1694,680,1261,5,0.731,0.9208,0.955,0.7367
+p1_warmcache_fold,P1,"fold, inner out-of-fold",annotation-warmed,D1@own,0.7744,0.5773,0.6615,0.0053,0.6915,1706,497,1249,5,0.731,0.9208,0.955,0.7367
+p1_warmcache_fold,P1,"fold, inner out-of-fold",annotation-warmed,D2@own,0.7758,0.5804,0.664,0.0022,0.6972,1715,496,1240,5,0.731,0.9208,0.955,0.7367
+p1_calib_pooled,P1,"pooled slices, all-table priors",prediction-derived,D0@own,0.7115,0.5557,0.6239,0.0037,0.6556,1642,667,1313,5,0.7208,0.8958,0.9414,0.7093
+p1_calib_pooled,P1,"pooled slices, all-table priors",prediction-derived,D1@own,0.774,0.5584,0.6486,0.0069,0.6713,1650,483,1305,5,0.7208,0.8958,0.9414,0.7093
+p1_calib_pooled,P1,"pooled slices, all-table priors",prediction-derived,D2@own,0.7728,0.5658,0.653,0.0081,0.6733,1672,495,1283,5,0.7208,0.8958,0.9414,0.7093
+p1_calib_pooled_fitprior,P1,"pooled, fit-only priors",prediction-derived,D0@own,0.7326,0.5408,0.6216,0.0081,0.6461,1598,587,1357,5,0.7208,0.8958,0.9414,0.7093
+p1_calib_pooled_fitprior,P1,"pooled, fit-only priors",prediction-derived,D1@own,0.7827,0.556,0.65,0.0044,0.6715,1643,457,1312,5,0.7208,0.8958,0.9414,0.7093
+p1_calib_pooled_fitprior,P1,"pooled, fit-only priors",prediction-derived,D2@own,0.7846,0.5594,0.6528,0.0068,0.6719,1653,457,1302,5,0.7208,0.8958,0.9414,0.7093
+p1_calib_slice,P1,"fold, 1/6 slice",prediction-derived,D0@own,0.732,0.5343,0.6175,0.006,0.6385,1579,580,1376,5,0.7208,0.8958,0.9414,0.7093
+p1_calib_slice,P1,"fold, 1/6 slice",prediction-derived,D1@own,0.7818,0.5506,0.6458,0.0064,0.6653,1627,456,1328,5,0.7208,0.8958,0.9414,0.7093
+p1_calib_slice,P1,"fold, 1/6 slice",prediction-derived,D2@own,0.7823,0.5519,0.6464,0.0098,0.6636,1631,460,1324,5,0.7208,0.8958,0.9414,0.7093
+p1_main,P1,"fold, inner out-of-fold",prediction-derived,D0@own,0.7208,0.5472,0.622,0.0069,0.6515,1617,627,1338,5,0.7208,0.8958,0.9414,0.7093
+p1_main,P1,"fold, inner out-of-fold",prediction-derived,D1@own,0.7708,0.5563,0.6461,0.0047,0.669,1644,490,1311,5,0.7208,0.8958,0.9414,0.7093
+p1_main,P1,"fold, inner out-of-fold",prediction-derived,D2@own,0.7713,0.5645,0.6518,0.0065,0.6723,1668,495,1287,5,0.7208,0.8958,0.9414,0.7093
+gold_gen_G0_pooled,gold,"pooled slices, all-table priors, statement matching (G0)",annotation-warmed,D0@own,0.7372,0.5922,0.6558,0.0127,0.6921,1750,635,1205,5,0.7462,0.9152,0.9552,0.7412
+gold_gen_G0_pooled,gold,"pooled slices, all-table priors, statement matching (G0)",annotation-warmed,D1@own,0.7844,0.5926,0.6749,0.0097,0.7048,1751,483,1204,5,0.7462,0.9152,0.9552,0.7412
+gold_gen_G0_pooled,gold,"pooled slices, all-table priors, statement matching (G0)",annotation-warmed,D2@own,0.7857,0.5976,0.6787,0.0094,0.709,1766,484,1189,5,0.7462,0.9152,0.9552,0.7412
+gold_gen_G0,gold,"fold, inner out-of-fold, statement matching (G0)",annotation-warmed,D0@own,0.7618,0.5709,0.6526,0.01,0.6857,1687,528,1268,5,0.7462,0.9152,0.9552,0.7412
+gold_gen_G0,gold,"fold, inner out-of-fold, statement matching (G0)",annotation-warmed,D1@own,0.7922,0.5838,0.6721,0.0105,0.701,1725,453,1230,5,0.7462,0.9152,0.9552,0.7412
+gold_gen_G0,gold,"fold, inner out-of-fold, statement matching (G0)",annotation-warmed,D2@own,0.7973,0.5885,0.6772,0.0116,0.7058,1739,442,1216,5,0.7462,0.9152,0.9552,0.7412
+gold_calib_pooled,gold,"pooled slices, all-table priors",annotation-warmed,D0@own,0.7143,0.6108,0.6579,0.0021,0.6979,1805,727,1150,5,0.7834,0.8924,0.9415,0.7472
+gold_calib_pooled,gold,"pooled slices, all-table priors",annotation-warmed,D1@own,0.773,0.6102,0.6818,0.0057,0.7159,1803,531,1152,5,0.7834,0.8924,0.9415,0.7472
+gold_calib_pooled,gold,"pooled slices, all-table priors",annotation-warmed,D2@own,0.7594,0.6206,0.6828,0.0103,0.7178,1834,584,1121,5,0.7834,0.8924,0.9415,0.7472
+gold_calib_pooled_fitprior,gold,"pooled, fit-only priors",annotation-warmed,D0@own,0.7231,0.6071,0.6598,0.0042,0.6998,1794,689,1161,5,0.7834,0.8924,0.9415,0.7472
+gold_calib_pooled_fitprior,gold,"pooled, fit-only priors",annotation-warmed,D1@own,0.7612,0.6129,0.6788,0.0049,0.7146,1811,570,1144,5,0.7834,0.8924,0.9415,0.7472
+gold_calib_pooled_fitprior,gold,"pooled, fit-only priors",annotation-warmed,D2@own,0.7792,0.6132,0.6862,0.0057,0.7182,1812,514,1143,5,0.7834,0.8924,0.9415,0.7472
+gold_calib_slice,gold,"fold, 1/6 slice",annotation-warmed,D0@own,0.7341,0.5912,0.6542,0.005,0.6872,1747,638,1208,5,0.7834,0.8924,0.9415,0.7472
+gold_calib_slice,gold,"fold, 1/6 slice",annotation-warmed,D1@own,0.7672,0.6024,0.6747,0.0088,0.707,1780,542,1175,5,0.7834,0.8924,0.9415,0.7472
+gold_calib_slice,gold,"fold, 1/6 slice",annotation-warmed,D2@own,0.776,0.6095,0.6826,0.0059,0.7134,1801,521,1154,5,0.7834,0.8924,0.9415,0.7472
+gold_main,gold,"fold, inner out-of-fold",annotation-warmed,D0@own,0.7447,0.5929,0.6598,0.0036,0.6927,1752,604,1203,5,0.7834,0.8924,0.9415,0.7472
+gold_main,gold,"fold, inner out-of-fold",annotation-warmed,D1@own,0.7798,0.6051,0.6814,0.0079,0.7144,1788,505,1167,5,0.7834,0.8924,0.9415,0.7472
+gold_main,gold,"fold, inner out-of-fold",annotation-warmed,D2@own,0.7881,0.6091,0.6872,0.0082,0.7183,1800,484,1155,5,0.7834,0.8924,0.9415,0.7472
+gold_recovery_pooled,gold,"pooled slices, all-table priors, + recovery",annotation-warmed,D0@own,0.7174,0.6342,0.6714,0.0219,0.7124,1874,761,1081,5,0.819,0.893,0.9422,0.7704
+gold_recovery_pooled,gold,"pooled slices, all-table priors, + recovery",annotation-warmed,D1@own,0.7447,0.642,0.6894,0.0079,0.7272,1897,652,1058,5,0.819,0.893,0.9422,0.7704
+gold_recovery_pooled,gold,"pooled slices, all-table priors, + recovery",annotation-warmed,D2@own,0.7533,0.6487,0.697,0.005,0.7323,1917,629,1038,5,0.819,0.893,0.9422,0.7704
+gold_recovery,gold,"fold, inner out-of-fold, + recovery",annotation-warmed,D0@own,0.7689,0.6074,0.6784,0.0061,0.7089,1795,541,1160,5,0.819,0.893,0.9422,0.7704
+gold_recovery,gold,"fold, inner out-of-fold, + recovery",annotation-warmed,D1@own,0.7772,0.6244,0.6924,0.0048,0.7242,1845,529,1110,5,0.819,0.893,0.9422,0.7704
+gold_recovery,gold,"fold, inner out-of-fold, + recovery",annotation-warmed,D2@own,0.7849,0.6308,0.6994,0.0061,0.7309,1864,511,1091,5,0.819,0.893,0.9422,0.7704

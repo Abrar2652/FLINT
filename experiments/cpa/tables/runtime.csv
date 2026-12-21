@@ -1,0 +1,4 @@
+repeat,imports,load_tables,open_knowledge_cache,load_links,candidate_generation,encoder_load,features_and_encoding,fit_one_outer_fold,calibration_inner_refits_one_outer_fold,inference_test_fold,decoding_D2_test_fold,total_elapsed,per_table_latency_median,tables_per_second_test_inference,fitted_ensemble_bytes,peak_rss_mb,record_cache_bytes,omp_num_threads,load_average
+runtime_r0,0.447,2.085,8.178,0.048,53.159,2.221,7.905,1.371,13.522,0.08,0.02,93.457,0.1736,500.0,1149660,911.1094,30365112,4,"[7.3, 10.0, 15.4]"
+runtime_r1,0.409,2.156,7.581,0.048,49.814,1.848,7.98,1.176,12.256,0.078,0.021,87.911,0.1808,505.0505,1149660,909.332,30365112,4,"[6.7, 9.0, 14.6]"
+runtime_r2,0.376,2.092,5.793,0.048,53.067,2.165,7.932,1.433,14.365,0.078,0.021,91.731,0.1738,505.0505,1149660,904.5,30365112,4,"[6.3, 8.3, 13.8]"

@@ -1,0 +1,4 @@
+dataset,tables_with_cpa,gold_edges,multi_subject_tables,tables_with_multi_parent_object,multi_parent_objects,tables_with_cycle,cycle_lengths,tables_with_parallel_properties,parallel_pairs,representable_by_arborescence,representable_by_one_parent,arborescence_ceiling,one_parent_ceiling,subject_column_count
+250wt,250,591,65,1,1,0,{},0,0,590,590,0.9983,0.9983,
+hardtables,3889,6063,0,0,0,0,{},0,0,6063,6063,1.0,1.0,"{""1"": 3889}"
+wikidatatables,10089,15123,0,0,0,0,{},0,0,15123,15123,1.0,1.0,"{""1"": 10089}"

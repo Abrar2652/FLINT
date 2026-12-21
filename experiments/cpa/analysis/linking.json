@@ -1,0 +1,74 @@
+{
+ "gold_cells": 27629,
+ "gold_cells_with_several_accepted_ids": 1016,
+ "cell_weighted": {
+  "gold_below_first": {
+   "count": 6035,
+   "share": 0.21842991060117992
+  },
+  "correct": {
+   "count": 15556,
+   "share": 0.5630315972347896
+  },
+  "gold_absent": {
+   "count": 2001,
+   "share": 0.07242390242136885
+  },
+  "empty_result": {
+   "count": 1105,
+   "share": 0.039994208983314634
+  },
+  "column_not_selected": {
+   "count": 2932,
+   "share": 0.10612038075934706
+  }
+ },
+ "top1_accuracy_all_gold_cells": 0.5630315972347896,
+ "cells_with_nonempty_list": 23592,
+ "recall_at_k_given_nonempty_list": {
+  "1": 0.6593760596812479,
+  "5": 0.817480501865039,
+  "10": 0.8641912512716174
+ },
+ "recall_at_k_all_gold_cells": {
+  "1": 0.5630315972347896,
+  "5": 0.6980346737124037,
+  "10": 0.7379203011328677
+ },
+ "mean_list_length": 24.766827738216346,
+ "top1_failures_gold_absent_share": 0.16574173776194814,
+ "distinct_mentions": 15121,
+ "distinct_mentions_by_majority_reason": {
+  "gold_below_first": 2883,
+  "correct": 8610,
+  "gold_absent": 811,
+  "empty_result": 947,
+  "column_not_selected": 1870
+ },
+ "links_on_cells_without_gold_link": 7565,
+ "predicted_links": 31157,
+ "notes": "Lists are capped at 50 hits; redirects and merged items are not resolved, so a gold ID that now redirects counts as absent (unknown share).",
+ "fact_record_coverage_of_predicted_links": {
+  "prediction_cache": {
+   "distinct": 15155,
+   "distinct_with_record": 15153,
+   "distinct_missing": 2,
+   "cells": 31157,
+   "cells_with_record": 31155
+  },
+  "annotation_warmed_cache": {
+   "distinct": 15155,
+   "distinct_with_record": 9251,
+   "distinct_missing": 5904,
+   "cells": 31157,
+   "cells_with_record": 20455
+  }
+ },
+ "warm_cache_links_gold_entity_columns": {
+  "distinct": 16056,
+  "distinct_with_warm_record": 9280,
+  "distinct_missing": 6776,
+  "cells": 33112,
+  "cells_with_warm_record": 20258
+ }
+}

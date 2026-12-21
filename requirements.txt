@@ -1,0 +1,16 @@
+# Exact versions used for every reported number (Python 3.12.3, Linux x86_64).
+# The neural control was run with torch==2.4.0+cu121; everything else uses the CPU build.
+numpy==2.4.4
+scipy==1.17.1
+scikit-learn==1.8.0
+networkx==3.6.1
+threadpoolctl==3.8.0
+torch==2.4.0
+sentence-transformers==5.5.1
+transformers==4.57.6
+tokenizers==0.22.2
+huggingface-hub==0.36.2
+sem-desc==6.19.3
+matplotlib==3.10.8
+pandas==2.3.3
+pytest==9.2.0

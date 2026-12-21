@@ -1,0 +1,19 @@
+system,source,F,P,R,micro_f1,mean_table_f1,tp,fp,fn,delta_micro_f1,ci_lo,ci_hi,delta_mean_table_f1,ci_lo_table,ci_hi_table,sign_wins,sign_losses,sign_p
+GRAMS+,artifact aggregate (mean of per-table semantic-model F1),0.6641,,,,,,,,,,,,,,,,
+MTab,artifact aggregate (mean of per-table semantic-model F1),0.5402,,,,,,,,,,,,,,,,
+DAGOBAH,artifact aggregate (mean of per-table semantic-model F1),0.6184,,,,,,,,,,,,,,,,
+GRAMS+,common metric,,0.7231,0.5567,0.6291,0.6589,329,126,262,,,,,,,,,
+MTab,common metric,,0.5711,0.4078,0.4758,0.5359,241,181,350,,,,,,,,,
+DAGOBAH,common metric,,0.5592,0.5431,0.5511,0.6238,321,253,270,,,,,,,,,
+p1_main D2@own,FLINT (common metric),,0.7713,0.5645,0.6518,0.6723,,,,,,,,,,,,
+p1_main D1@own,FLINT (common metric),,0.7708,0.5563,0.6461,0.669,,,,,,,,,,,,
+p1_main D0@own,FLINT (common metric),,0.7208,0.5472,0.622,0.6515,,,,,,,,,,,,
+p1_main D2@own vs GRAMS+,paired: FLINT - system,,,,,,,,,0.0227,-0.0174,0.0615,0.0134,-0.0269,0.0538,66,73,0.611
+p1_main D2@own vs MTab,paired: FLINT - system,,,,,,,,,0.176,0.1247,0.2263,0.1364,0.0894,0.1822,108,59,0.0002
+p1_main D2@own vs DAGOBAH,paired: FLINT - system,,,,,,,,,0.1007,0.0604,0.1396,0.0485,0.0079,0.0869,98,65,0.012
+p1_main D1@own vs GRAMS+,paired: FLINT - system,,,,,,,,,0.017,-0.0231,0.0557,0.0101,-0.0296,0.0498,67,72,0.7345
+p1_main D1@own vs MTab,paired: FLINT - system,,,,,,,,,0.1703,0.1199,0.2202,0.1331,0.087,0.1774,108,61,0.0004
+p1_main D1@own vs DAGOBAH,paired: FLINT - system,,,,,,,,,0.095,0.0554,0.1328,0.0452,0.0062,0.0825,97,67,0.0232
+p1_main D0@own vs GRAMS+,paired: FLINT - system,,,,,,,,,-0.0071,-0.0464,0.0323,-0.0074,-0.0472,0.0325,63,81,0.1563
+p1_main D0@own vs MTab,paired: FLINT - system,,,,,,,,,0.1462,0.0995,0.192,0.1156,0.0707,0.159,110,61,0.0002
+p1_main D0@own vs DAGOBAH,paired: FLINT - system,,,,,,,,,0.0709,0.0355,0.1056,0.0277,-0.0104,0.064,90,66,0.0652

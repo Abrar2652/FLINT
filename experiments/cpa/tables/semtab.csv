@@ -1,0 +1,21 @@
+task,dataset,protocol,headers,tables,valid_tables,test_tables,targets_evaluated,predicted,P,R,f1,f1_sd,seeds,official_scorer_f1,counting_f1,grams_algorithm_f1
+CPA (targets given),hardtables,cv,blank,3889,200,3689,6063,6033,0.9762,0.9714,0.9738,0.0005,5,0.9737,,
+CPA (targets given),hardtables,cv,verbatim,3889,200,3689,6063,6033,0.9765,0.9717,0.9741,0.0006,5,0.974,,
+CPA (targets given),hardtables,valid_to_test,blank,3889,200,3689,5744,5716,0.9645,0.9598,0.9621,0.0,5,0.962,,
+CPA (targets given),hardtables,valid_to_test,verbatim,3889,200,3689,5744,5716,0.964,0.9593,0.9616,0.0,5,0.9615,,
+CPA (targets given),wikidatatables,cv,blank,10089,485,9604,15123,14975,0.9846,0.9749,0.9797,0.0005,5,0.9797,,
+CPA (targets given),wikidatatables,cv,verbatim,10089,485,9604,15123,14975,0.9854,0.9757,0.9805,0.0006,5,0.9805,,
+CPA (targets given),wikidatatables,valid_to_test,blank,10089,485,9604,14413,14272,0.9737,0.9642,0.9689,0.0,5,0.9689,,
+CPA (targets given),wikidatatables,valid_to_test,verbatim,10089,485,9604,14413,14272,0.9755,0.966,0.9708,0.0,5,0.9708,,
+CTA (approximate cscore),250wt,cv,blank,250,,,809,,,,0.7819,0.0024,5,,0.7224,0.7321
+CTA (approximate cscore),250wt,cv,verbatim,250,,,809,,,,0.7821,0.0015,5,,0.7224,0.7321
+CTA (approximate cscore),hardtables,cv,blank,3890,,,4751,,,,0.9491,0.0008,5,,0.9146,0.9188
+CTA (approximate cscore),hardtables,cv,verbatim,3890,,,4751,,,,0.9498,0.0008,5,,0.9146,0.9188
+CTA (approximate cscore),hardtables,valid_to_test,blank,3690,,,4511,,,,0.8677,0.0,5,,0.9142,0.9185
+CTA (approximate cscore),hardtables,valid_to_test,verbatim,3690,,,4511,,,,0.869,0.0,5,,0.9142,0.9185
+CTA (approximate cscore),wikidatatables,cv,blank,10417,,,12954,,,,0.9373,0.0005,5,,0.9244,0.9324
+CTA (approximate cscore),wikidatatables,cv,verbatim,10417,,,12954,,,,0.9368,0.0009,5,,0.9244,0.9324
+CTA (approximate cscore),wikidatatables,valid_to_test,blank,9917,,,12331,,,,0.8545,0.0006,5,,0.9241,0.932
+CTA (approximate cscore),wikidatatables,valid_to_test,verbatim,9917,,,12331,,,,0.8532,0.0005,5,,0.9241,0.932
+"CTA (approximate cscore), diagnostic: prior feature constant",hardtables,valid_to_test,verbatim,3690,,,4511,,,,0.9208,0.0,1,,0.9142,0.9185
+"CTA (approximate cscore), diagnostic: prior feature constant",wikidatatables,valid_to_test,verbatim,9917,,,12331,,,,0.9348,0.0,1,,0.9241,0.932
